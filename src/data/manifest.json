@@ -1,16 +1,41 @@
 {
-  "generatedAt": "2026-11-27T06:42:29.069Z",
+  "generatedAt": "2026-12-24T10:28:14.260Z",
   "siteTitle": "Зоопарк Долбоебов",
   "siteDescription": "Холсты и связи",
   "notes": [
     {
-      "slug": "ukrchernigovevgeniyholst-evgeniya-a5439b",
-      "title": "Холст Евгения",
-      "folder": "УКР/Чернигов/Евгений",
+      "slug": "rfekaterinburgdanil-kartashov-aleksandrovichdanil-kartashov-aleksandrovi-0a2a1f",
+      "title": "Данил Карташов Александрович (Mattiss96, mrzarlikaa)",
+      "folder": "РФ/Екатеринбург/Данил Карташов Александрович",
       "kind": "canvas",
       "tags": [],
-      "description": "Холст · 10 узлов · 9 связей",
-      "updated": "2026-11-26T19:50:11.933Z",
+      "description": "Холст · 53 узлов · 52 связей",
+      "updated": "2026-12-24T10:27:30.270Z",
+      "words": 0,
+      "outgoing": [
+        "rfekaterinburgdanil-kartashov-aleksandrovichdrevo-pidafilskogo-roda-e49228",
+        "rfekaterinburgmakar-semyshev-mihaylovichholst-makara-2db732"
+      ]
+    },
+    {
+      "slug": "ukrkievіvanov-іvan-andrіyovich-anonim-schaste-01c487",
+      "title": "☭☭Аноним☭☭ счастье",
+      "folder": "УКР/Киев/Іванов Іван Андрійович",
+      "kind": "canvas",
+      "tags": [],
+      "description": "Холст · 18 узлов · 17 связей",
+      "updated": "2026-12-24T10:26:13.404Z",
+      "words": 0,
+      "outgoing": []
+    },
+    {
+      "slug": "rfmoskvasergiev-posadskoropuskovskvika-alekseevnaholst-viki-0ba2a9",
+      "title": "Холст Вики",
+      "folder": "РФ/Москва/Сергиев-Посад/Скоропусковск/Вика Алексеевна",
+      "kind": "canvas",
+      "tags": [],
+      "description": "Холст · 9 узлов · 8 связей",
+      "updated": "2026-12-17T17:21:00.279Z",
       "words": 0,
       "outgoing": []
     },
@@ -21,48 +46,28 @@
       "kind": "canvas",
       "tags": [],
       "description": "Холст · 144 узлов · 168 связей",
-      "updated": "2026-11-26T19:49:28.989Z",
+      "updated": "2026-12-17T14:07:57.557Z",
       "words": 0,
       "outgoing": [
         "rbartem-goroshkoartem-goroshko-82bdb6",
-        "rfekaterinburgmakar-semyshevholst-makara-ee72d5",
+        "rfekaterinburgdanil-kartashov-aleksandrovichdanil-kartashov-aleksandrovi-0a2a1f",
+        "rfekaterinburgmakar-semyshev-mihaylovichholst-makara-2db732",
         "ukrcherkassyvlad-zasedkovlad-zasedko-e32427"
       ]
     },
     {
-      "slug": "rfekaterinburgmakar-semyshevholst-makara-ee72d5",
+      "slug": "rfekaterinburgmakar-semyshev-mihaylovichholst-makara-2db732",
       "title": "Холст Макара",
-      "folder": "РФ/Екатеринбург/Макар Семышев",
+      "folder": "РФ/Екатеринбург/Макар Семышев Михайлович",
       "kind": "canvas",
       "tags": [],
       "description": "Холст · 24 узлов · 21 связей",
-      "updated": "2026-11-26T19:49:28.973Z",
+      "updated": "2026-12-15T18:25:44.168Z",
       "words": 0,
       "outgoing": [
+        "rfekaterinburgdanil-kartashov-aleksandrovichdanil-kartashov-aleksandrovi-0a2a1f",
         "rfekaterinburgdanil-kartashov-aleksandrovichdrevo-pidafilskogo-roda-e49228"
       ]
-    },
-    {
-      "slug": "rfmoskvasergiev-posadskoropuskovskmisha-chernyshovholst-mishi-fdeae2",
-      "title": "Холст Миши",
-      "folder": "РФ/Москва/Сергиев-Посад/Скоропусковск/Миша Чернышов",
-      "kind": "canvas",
-      "tags": [],
-      "description": "Холст · 5 узлов · 5 связей",
-      "updated": "2026-11-26T19:32:14.173Z",
-      "words": 0,
-      "outgoing": []
-    },
-    {
-      "slug": "rfmoskvasergiev-posadskoropuskovskvika-alekseevnaholst-viki-0ba2a9",
-      "title": "Холст Вики",
-      "folder": "РФ/Москва/Сергиев-Посад/Скоропусковск/Вика Алексеевна",
-      "kind": "canvas",
-      "tags": [],
-      "description": "Холст · 8 узлов · 7 связей",
-      "updated": "2026-11-25T11:23:34.299Z",
-      "words": 0,
-      "outgoing": []
     },
     {
       "slug": "rfmoskvasergiev-posadhotkovoyasminaholst-yasminy-3abe86",
@@ -71,7 +76,29 @@
       "kind": "canvas",
       "tags": [],
       "description": "Холст · 19 узлов · 16 связей",
-      "updated": "2026-11-25T11:04:05.828Z",
+      "updated": "2026-12-15T18:20:24.317Z",
+      "words": 0,
+      "outgoing": []
+    },
+    {
+      "slug": "rfmoskvasergiev-posadskoropuskovskmisha-chernyshovholst-mishi-fdeae2",
+      "title": "Холст Миши",
+      "folder": "РФ/Москва/Сергиев-Посад/Скоропусковск/Миша Чернышов",
+      "kind": "canvas",
+      "tags": [],
+      "description": "Холст · 5 узлов · 5 связей",
+      "updated": "2026-12-15T18:20:00.023Z",
+      "words": 0,
+      "outgoing": []
+    },
+    {
+      "slug": "ukrchernigovevgeniyholst-evgeniya-a5439b",
+      "title": "Холст Евгения",
+      "folder": "УКР/Чернигов/Евгений",
+      "kind": "canvas",
+      "tags": [],
+      "description": "Холст · 10 узлов · 9 связей",
+      "updated": "2026-11-26T19:50:11.933Z",
       "words": 0,
       "outgoing": []
     },
@@ -148,32 +175,53 @@
     "rbartem-goroshkoprufy-9819f2": [],
     "rbartem-goroshkoucheba-artema-goroshko-eb1465": [],
     "rbvlad-okuroklichnye-dannye-vlada-okurka-41263e": [],
+    "rfekaterinburgdanil-kartashov-aleksandrovichdanil-kartashov-aleksandrovi-0a2a1f": [
+      "rfekaterinburgdanil-kartashov-aleksandrovichdrevo-pidafilskogo-roda-e49228",
+      "rfekaterinburgmakar-semyshev-mihaylovichholst-makara-2db732"
+    ],
     "rfekaterinburgdanil-kartashov-aleksandrovichdrevo-pidafilskogo-roda-e49228": [
       "rbartem-goroshkoartem-goroshko-82bdb6",
-      "rfekaterinburgmakar-semyshevholst-makara-ee72d5",
+      "rfekaterinburgdanil-kartashov-aleksandrovichdanil-kartashov-aleksandrovi-0a2a1f",
+      "rfekaterinburgmakar-semyshev-mihaylovichholst-makara-2db732",
       "ukrcherkassyvlad-zasedkovlad-zasedko-e32427"
     ],
+    "rfekaterinburgdanil-kartashov-aleksandrovichzags-baby-matiza-i-deda-mati-8c19a3": [],
+    "rfekaterinburgdanil-kartashov-aleksandrovichzags-olgi-i-aleksandra-7dc5e7": [],
+    "rfekaterinburgdanil-kartashov-aleksandrovichzags-semi-semyshevyh-82eac3": [],
     "rfekaterinburgdanil-kartashov-aleksandrovichzaprosy-na-pornohabe-matiza-fddeee": [],
+    "rfekaterinburgdanil-kartashov-aleksandrovichkeys-fotografiy-mamy-matiza-f00f1e": [],
+    "rfekaterinburgdanil-kartashov-aleksandrovichkeys-fotografiy-ottsa-matiza-0f2e61": [],
     "rfekaterinburgdanil-kartashov-aleksandrovichklass-11-v-d6cd6b": [],
-    "rfekaterinburgdanil-kartashov-aleksandrovichlichnye-dannye-baby-matiza-275519": [],
+    "rfekaterinburgdanil-kartashov-aleksandrovichlichnye-dannye-baby-matiza-p-98e9a0": [],
+    "rfekaterinburgdanil-kartashov-aleksandrovichlichnye-dannye-brata-makara-d99252": [],
     "rfekaterinburgdanil-kartashov-aleksandrovichlichnye-dannye-brata-matiza-aae7b0": [],
+    "rfekaterinburgdanil-kartashov-aleksandrovichlichnye-dannye-vtorogo-muzha-1306f8": [],
+    "rfekaterinburgdanil-kartashov-aleksandrovichlichnye-dannye-devushki-brat-0b06a3": [],
+    "rfekaterinburgdanil-kartashov-aleksandrovichlichnye-dannye-deda-matiza-p-01ae94": [],
     "rfekaterinburgdanil-kartashov-aleksandrovichlichnye-dannye-deda-matiza-42daec": [],
     "rfekaterinburgdanil-kartashov-aleksandrovichlichnye-dannye-dyadi-matiza-620475": [],
     "rfekaterinburgdanil-kartashov-aleksandrovichlichnye-dannye-zhena-dyadi-m-4c9723": [],
     "rfekaterinburgdanil-kartashov-aleksandrovichlichnye-dannye-materi-makara-669031": [],
     "rfekaterinburgdanil-kartashov-aleksandrovichlichnye-dannye-materi-matiza-ff4ca7": [],
     "rfekaterinburgdanil-kartashov-aleksandrovichlichnye-dannye-matiza-8e1a14": [],
+    "rfekaterinburgdanil-kartashov-aleksandrovichlichnye-dannye-novogo-ebyrya-cd2fe4": [],
     "rfekaterinburgdanil-kartashov-aleksandrovichlichnye-dannye-ottsa-makara-6ec4f9": [],
     "rfekaterinburgdanil-kartashov-aleksandrovichlichnye-dannye-ottsa-matiza-e6b8f9": [],
+    "rfekaterinburgdanil-kartashov-aleksandrovichlichnye-dannye-pervogo-muzha-afa8e9": [],
+    "rfekaterinburgdanil-kartashov-aleksandrovichlichnye-dannye-pervogo-reben-5144a7": [],
     "rfekaterinburgdanil-kartashov-aleksandrovichlichnye-dannye-sestry-matiza-19d1a0": [],
     "rfekaterinburgdanil-kartashov-aleksandrovichlichnye-dannye-synovey-dyadi-db8bff": [],
     "rfekaterinburgdanil-kartashov-aleksandrovichmatiz-i-makar-ugrozhayut-f99da6": [],
+    "rfekaterinburgdanil-kartashov-aleksandrovichrebenok-sestry-matiza-3139c8": [],
+    "rfekaterinburgdanil-kartashov-aleksandrovichsvedeniya-o-pravonarusheniya-c20af9": [],
+    "rfekaterinburgdanil-kartashov-aleksandrovichsvedeniya-o-pravonarusheniya-e08601": [],
     "rfekaterinburgdanil-kartashov-aleksandrovichshkola-matiza-0b1214": [],
-    "rfekaterinburgmakar-semyshevvselennye-i-razbor-po-makaru-802892": [],
-    "rfekaterinburgmakar-semyshevkakuyu-rol-igraet-makar-e33bee": [],
-    "rfekaterinburgmakar-semyshevlichnye-dannye-druga-matiza-b6c639": [],
-    "rfekaterinburgmakar-semyshevstatus-po-politike-makara-i-matiza-dca58c": [],
-    "rfekaterinburgmakar-semyshevholst-makara-ee72d5": [
+    "rfekaterinburgmakar-semyshev-mihaylovichvselennye-i-razbor-po-makaru-1bd074": [],
+    "rfekaterinburgmakar-semyshev-mihaylovichkakuyu-rol-igraet-makar-bdde93": [],
+    "rfekaterinburgmakar-semyshev-mihaylovichlichnye-dannye-druga-matiza-5c70ff": [],
+    "rfekaterinburgmakar-semyshev-mihaylovichstatus-po-politike-makara-i-mati-fee8dc": [],
+    "rfekaterinburgmakar-semyshev-mihaylovichholst-makara-2db732": [
+      "rfekaterinburgdanil-kartashov-aleksandrovichdanil-kartashov-aleksandrovi-0a2a1f",
       "rfekaterinburgdanil-kartashov-aleksandrovichdrevo-pidafilskogo-roda-e49228"
     ],
     "rfmoskvasergiev-posadskoropuskovskvika-alekseevnalichnye-dannye-viki-ale-7e4313": [],
@@ -195,6 +243,15 @@
     "rfomsksindyanov-artem-vladislavovichsindyanov-artem-vladislavovich-e395bd": [],
     "rfrespublika-buryatiyavikalichnye-dannye-viki-reny-ad5f6c": [],
     "rfrespublika-buryatiyavikalichnye-dannye-materi-viki-reny-74d5f9": [],
+    "ukrkievіvanov-іvan-andrіyovichzhalkie-ugrozki-34c478": [],
+    "ukrkievіvanov-іvan-andrіyovichzags-maslakova-ae81c2": [],
+    "ukrkievіvanov-іvan-andrіyovichzags-nelichenko-019533": [],
+    "ukrkievіvanov-іvan-andrіyovichlichnye-dannye-deda-anonim-schaste-5008d0": [],
+    "ukrkievіvanov-іvan-andrіyovichlichnye-dannye-materi-anonim-schaste-a9c380": [],
+    "ukrkievіvanov-іvan-andrіyovichlichnye-dannye-ottsa-anonim-schaste-1aea2b": [],
+    "ukrkievіvanov-іvan-andrіyovichlichnye-dannye-sestry-anonim-schaste-8606b2": [],
+    "ukrkievіvanov-іvan-andrіyovichlichnye-dannye-anonim-schaste-1b9e8b": [],
+    "ukrkievіvanov-іvan-andrіyovich-anonim-schaste-01c487": [],
     "ukrcherkassyvlad-zasedkovlad-zasedko-e32427": [
       "rfekaterinburgdanil-kartashov-aleksandrovichdrevo-pidafilskogo-roda-e49228"
     ],
@@ -1177,6 +1234,1217 @@
         "media": 39
       }
     },
+    "rfekaterinburgdanil-kartashov-aleksandrovichdanil-kartashov-aleksandrovi-0a2a1f": {
+      "slug": "rfekaterinburgdanil-kartashov-aleksandrovichdanil-kartashov-aleksandrovi-0a2a1f",
+      "title": "Данил Карташов Александрович (Mattiss96, mrzarlikaa)",
+      "folder": "РФ/Екатеринбург/Данил Карташов Александрович",
+      "nodes": [
+        {
+          "id": "4dd9e020bc6d4c52",
+          "type": "group",
+          "x": 2020,
+          "y": -1620,
+          "width": 2103,
+          "height": 630,
+          "color": null,
+          "kind": "group",
+          "title": "Мать Данила Карташова",
+          "text": "",
+          "preview": "",
+          "url": null
+        },
+        {
+          "id": "6c3305df21cd21dd",
+          "type": "group",
+          "x": 2860,
+          "y": -940,
+          "width": 1120,
+          "height": 400,
+          "color": null,
+          "kind": "group",
+          "title": "Дед Данила Карташова",
+          "text": "",
+          "preview": "",
+          "url": null
+        },
+        {
+          "id": "687591873804f09f",
+          "type": "file",
+          "x": 360,
+          "y": -2560,
+          "width": 760,
+          "height": 560,
+          "color": null,
+          "kind": "note",
+          "title": "Школа Матиза",
+          "slug": "rfekaterinburgdanil-kartashov-aleksandrovichshkola-matiza-0b1214",
+          "url": null,
+          "preview": "Название 1: Гбоу Свердловской Области Екатеринбургская Школа №1 Название 2: ГКОУ СО Екатеринбургская школа № 1 Адрес: ул. Татищева, 78, Екатеринбург, Свердловская обл., 620000 Сайт: https://xn--1-itbpro4b.xn--p1ai/ Телефон: +83432325550 Почта: esh73@inbox.ru Номер: +73432325550 ВК: Екатеринбургская школа № 1 Директор бюджетного учреждения Фио: Плетенецкая Ол",
+          "search": "Название 1: Гбоу Свердловской Области Екатеринбургская Школа №1 Название 2: ГКОУ СО Екатеринбургская школа № 1 Адрес: ул. Татищева, 78, Екатеринбург, Свердловская обл., 620000 Сайт: https://xn--1-itbpro4b.xn--p1ai/ Телефон: +83432325550 Почта: esh73@inbox.ru Номер: +73432325550 ВК: Екатеринбургская школа № 1 Директор бюджетного учреждения Фио: Плетенецкая Ольга Анатольевна Адрес: здание по адресу ул. Татищева, 78 Телефон: +73432325550 Почта: esh73@inbox.ru Часы приёма: среда с 14.00 до 17.00 Заместитель директора по УВР Фио: Хисматуллина Надежда Филициановна Адрес: здание по адресу ул. Татищева, 78 Телефон: +73432325550",
+          "text": ""
+        },
+        {
+          "id": "ce43f286a52cba56",
+          "type": "file",
+          "x": -4240,
+          "y": 760,
+          "width": 760,
+          "height": 559,
+          "color": null,
+          "kind": "note",
+          "title": "Личные данные матери Макара",
+          "slug": "rfekaterinburgdanil-kartashov-aleksandrovichlichnye-dannye-materi-makara-669031",
+          "url": null,
+          "preview": "Фио: Семышева Татьяна Альбертовна, ДР: 07.06.1970 Телефон: +79126276234 Адрес: Екатеринбург, улица Крестинского, д. 57, кв. 172 Паспорт: 6515055434 СНИЛС: 14872736300 Почты: radiusd@yandex.ru",
+          "search": "Фио: Семышева Татьяна Альбертовна, ДР: 07.06.1970 Телефон: +79126276234 Адрес: Екатеринбург, улица Крестинского, д. 57, кв. 172 Паспорт: 6515055434 СНИЛС: 14872736300 Почты: radiusd@yandex.ru",
+          "text": ""
+        },
+        {
+          "id": "749dbbd3277e7b77",
+          "type": "file",
+          "x": -3400,
+          "y": 760,
+          "width": 760,
+          "height": 1199,
+          "color": null,
+          "kind": "note",
+          "title": "Загс семьи Семышевых",
+          "slug": "rfekaterinburgdanil-kartashov-aleksandrovichzags-semi-semyshevyh-82eac3",
+          "url": null,
+          "preview": "",
+          "search": "",
+          "text": ""
+        },
+        {
+          "id": "395dd48d4c9f5ce4",
+          "type": "file",
+          "x": -2560,
+          "y": 760,
+          "width": 760,
+          "height": 559,
+          "color": null,
+          "kind": "note",
+          "title": "Личные данные брата Макара",
+          "slug": "rfekaterinburgdanil-kartashov-aleksandrovichlichnye-dannye-brata-makara-d99252",
+          "url": null,
+          "preview": "Фио: СЕМЫШЕВ ТРОФИМ МИХАЙЛОВИЧ ДР: 28.03.2008",
+          "search": "Фио: СЕМЫШЕВ ТРОФИМ МИХАЙЛОВИЧ ДР: 28.03.2008",
+          "text": ""
+        },
+        {
+          "id": "f9b570038cb9fbcb",
+          "type": "file",
+          "x": -2560,
+          "y": 2081,
+          "width": 760,
+          "height": 880,
+          "color": null,
+          "kind": "note",
+          "title": "Личные данные друга Матиза",
+          "slug": "rfekaterinburgmakar-semyshev-mihaylovichlichnye-dannye-druga-matiza-5c70ff",
+          "url": null,
+          "preview": "Личные данные: Фио: Макар Семышев Михайлович Номер: +79676386121 ТГ: @Makar1160 ВК: https://vk.ru/id1098404804 Почты: monarchbog620@mail.ru ruliz620@mail.ru Паспорт: 6514951869 · 6502015842 Статус: Умер от рака сердца, 15.09.2026",
+          "search": "Личные данные: Фио: Макар Семышев Михайлович Номер: +79676386121 ТГ: @Makar1160 ВК: https://vk.ru/id1098404804 Почты: monarchbog620@mail.ru ruliz620@mail.ru Паспорт: 6514951869 · 6502015842 Статус: Умер от рака сердца, 15.09.2026",
+          "text": ""
+        },
+        {
+          "id": "ac1460563e617301",
+          "type": "file",
+          "x": -3400,
+          "y": 2081,
+          "width": 760,
+          "height": 241,
+          "color": null,
+          "kind": "note",
+          "title": "Какую роль играет Макар",
+          "slug": "rfekaterinburgmakar-semyshev-mihaylovichkakuyu-rol-igraet-makar-bdde93",
+          "url": null,
+          "preview": "1) Роль девушки для Матиза (Данила Карташова Александровича) 2) Роль подруги в школе 3) Роль дефа Матиза (Данила Карташова Александровича) 4) Родил для Матиза девочку - Аня Карташова",
+          "search": "1) Роль девушки для Матиза (Данила Карташова Александровича) 2) Роль подруги в школе 3) Роль дефа Матиза (Данила Карташова Александровича) 4) Родил для Матиза девочку - Аня Карташова",
+          "text": ""
+        },
+        {
+          "id": "d6c0ccb118c5153a",
+          "type": "file",
+          "x": -4240,
+          "y": 1400,
+          "width": 760,
+          "height": 559,
+          "color": null,
+          "kind": "note",
+          "title": "Личные данные отца Макара",
+          "slug": "rfekaterinburgdanil-kartashov-aleksandrovichlichnye-dannye-ottsa-makara-6ec4f9",
+          "url": null,
+          "preview": "Фио: Семышев Михаил Викторович Адрес: Екатеринбург ул Авиационная дом 65/1 кв 333, подъезд 1, этаж 17 Номер: +79126276364 ДР: 28.01.1970 (56 лет) Имя на Miltor: Avantbeton.ru Почта: avantbeton@mail.ru",
+          "search": "Фио: Семышев Михаил Викторович Адрес: Екатеринбург ул Авиационная дом 65/1 кв 333, подъезд 1, этаж 17 Номер: +79126276364 ДР: 28.01.1970 (56 лет) Имя на Miltor: Avantbeton.ru Почта: avantbeton@mail.ru",
+          "text": ""
+        },
+        {
+          "id": "27f6a0feec86ea56",
+          "type": "file",
+          "x": -1720,
+          "y": 4000,
+          "width": 760,
+          "height": 880,
+          "color": null,
+          "kind": "note",
+          "title": "Личные данные девушки БРАТА МАТИЗА",
+          "slug": "rfekaterinburgdanil-kartashov-aleksandrovichlichnye-dannye-devushki-brat-0b06a3",
+          "url": null,
+          "preview": "Фио: Ложкина Елена Александровна 30.04.1993",
+          "search": "Фио: Ложкина Елена Александровна 30.04.1993",
+          "text": ""
+        },
+        {
+          "id": "6cb584e1657d144a",
+          "type": "file",
+          "x": -2560,
+          "y": 4960,
+          "width": 760,
+          "height": 740,
+          "color": null,
+          "kind": "note",
+          "title": "Ребенок СЕСТРЫ МАТИЗА",
+          "slug": "rfekaterinburgdanil-kartashov-aleksandrovichrebenok-sestry-matiza-3139c8",
+          "url": null,
+          "preview": "Фио: Помаскин Максим Сергеевич, 27.04.2020",
+          "search": "Фио: Помаскин Максим Сергеевич, 27.04.2020",
+          "text": ""
+        },
+        {
+          "id": "95c6be502aa7c1a8",
+          "type": "file",
+          "x": -1720,
+          "y": 4960,
+          "width": 760,
+          "height": 740,
+          "color": null,
+          "kind": "note",
+          "title": "Личные данные второго мужа СЕСТРЫ МАТИЗА",
+          "slug": "rfekaterinburgdanil-kartashov-aleksandrovichlichnye-dannye-vtorogo-muzha-1306f8",
+          "url": null,
+          "preview": "Фио: Помаскин Сергей Игоревич, 10.06.1984",
+          "search": "Фио: Помаскин Сергей Игоревич, 10.06.1984",
+          "text": ""
+        },
+        {
+          "id": "b083d5b13e32c4b1",
+          "type": "file",
+          "x": -2560,
+          "y": 6520,
+          "width": 760,
+          "height": 720,
+          "color": null,
+          "kind": "note",
+          "title": "Личные данные первого ребенка сестры Матиза",
+          "slug": "rfekaterinburgdanil-kartashov-aleksandrovichlichnye-dannye-pervogo-reben-5144a7",
+          "url": null,
+          "preview": "Фио: Карташова Дарья Васильевна, 05.02.2009",
+          "search": "Фио: Карташова Дарья Васильевна, 05.02.2009",
+          "text": ""
+        },
+        {
+          "id": "a832654e521b571d",
+          "type": "file",
+          "x": -880,
+          "y": 4960,
+          "width": 760,
+          "height": 2280,
+          "color": null,
+          "kind": "note",
+          "title": "Личные данные сестры Матиза",
+          "slug": "rfekaterinburgdanil-kartashov-aleksandrovichlichnye-dannye-sestry-matiza-19d1a0",
+          "url": null,
+          "preview": "ВК: https://vk.ru/foxoscorp909 Фио: Карташова Ирина Александровна Дата рождения: 02.07.1990, 36 лет В ЗАГС указано событие «Смерть» Дата смерти в записи: 06.04.2021 Причины смерти в записях: - B22.0Болезнь, вызванная ВИЧ, с проявлениями энцефалопатии - 1C62.3Болезнь, вызванная ВИЧ, клиническая стадия 4, без упоминания о туберкулезе или малярии Паспорт: 65200",
+          "search": "ВК: https://vk.ru/foxoscorp909 Фио: Карташова Ирина Александровна Дата рождения: 02.07.1990, 36 лет В ЗАГС указано событие «Смерть» Дата смерти в записи: 06.04.2021 Причины смерти в записях: - B22.0Болезнь, вызванная ВИЧ, с проявлениями энцефалопатии - 1C62.3Болезнь, вызванная ВИЧ, клиническая стадия 4, без упоминания о туберкулезе или малярии Паспорт: 6520013232 Телефон: 79271959883 СНИЛС: 09590546710 ИНН: 667802729187 Машина: AUDI A6, H070HK36, WAUZZZ4BZWN107749, 2022",
+          "text": ""
+        },
+        {
+          "id": "9ae82aa670c4ed9e",
+          "type": "file",
+          "x": -880,
+          "y": 4000,
+          "width": 760,
+          "height": 880,
+          "color": null,
+          "kind": "note",
+          "title": "Личные данные брата Матиза",
+          "slug": "rfekaterinburgdanil-kartashov-aleksandrovichlichnye-dannye-brata-matiza-aae7b0",
+          "url": null,
+          "preview": "Фио: Карташов Сергей Александрович Адрес: Россия, Свердловская область, Екатеринбург, улица Ереванская, д. 60, корп. 25, кв. 138 Адрес 2: Екатеринбург ул Сортировочная дом 12 кв 20, подъезд 1, этаж 9 (Старый адрес) ДР: 09.04.1987 Телефоны: +79321220808, +79506425498, +79533810808 ВК: https://vk.ru/id31978474 Скайп: skype:devil666heart666?call Одноклассники: ",
+          "search": "Фио: Карташов Сергей Александрович Адрес: Россия, Свердловская область, Екатеринбург, улица Ереванская, д. 60, корп. 25, кв. 138 Адрес 2: Екатеринбург ул Сортировочная дом 12 кв 20, подъезд 1, этаж 9 (Старый адрес) ДР: 09.04.1987 Телефоны: +79321220808, +79506425498, +79533810808 ВК: https://vk.ru/id31978474 Скайп: skype:devil666heart666?call Одноклассники: https://ok.ru/profile/493937831977 Почты: sergejmontaj380@gmail.com devilheart@eka-net.ru (пароль ghbdtn666) SERGEJ.KARTASOV.1987.04.09@RAMBLER.RU Номер карты: ~~5321304667300898~~ НОВЫЙ НОМЕР: 7083373207242784295 Паспорт: 6507060334 ИНН: 665904861254 СНИЛС: 09590546609 Выдан: ГУ МВД РОССИИ ПО СВЕРДЛОВСКОЙ ОБЛ. Код подразделения: 660-005 Работа: ~~Электрик~~ (НЕ РАБОТАЕТ/ПЕНСИОНЕР 2020–2026) Школа: №83 Екатеринбург Фейсбук: https://www.facebook.com/profile.php?id=100028191466182 Телефон(устройство): Infinix Note 40 Pro",
+          "text": ""
+        },
+        {
+          "id": "dbcc2a447fa48a5b",
+          "type": "file",
+          "x": -60,
+          "y": 3040,
+          "width": 760,
+          "height": 5060,
+          "color": null,
+          "kind": "note",
+          "title": "Загс Ольги и Александра",
+          "slug": "rfekaterinburgdanil-kartashov-aleksandrovichzags-olgi-i-aleksandra-7dc5e7",
+          "url": null,
+          "preview": "",
+          "search": "",
+          "text": ""
+        },
+        {
+          "id": "e0650e5e4fe8fedd",
+          "type": "file",
+          "x": -1720,
+          "y": 5800,
+          "width": 760,
+          "height": 600,
+          "color": null,
+          "kind": "note",
+          "title": "Сведения о правонарушениях СЕСТРА МАТИЗА",
+          "slug": "rfekaterinburgdanil-kartashov-aleksandrovichsvedeniya-o-pravonarusheniya-e08601",
+          "url": null,
+          "preview": "Фио: Карташова Ирина Александровна День рождения: 02.07.1990 Паспорт: 6516375921 Адрес места регистрации: Г.СВЕРДЛОВСК СВЕРДЛОВСКАЯ ОБЛ. РОССИЯ Дата постановки: 24.12.2018 Инициатор ареста: ГУ МВД РОССИИ ПО СВЕРДЛОВСКОЙ ОБЛ. ОП №15 УМВД РОССИИ ПО Г.ЕКАТЕРИНБУРГУ Статья: СТ.1581 Ч.0 (Часть 1 статьи 158 УК РФ (Кража) устанавливает ответственность за тайное хищ",
+          "search": "Фио: Карташова Ирина Александровна День рождения: 02.07.1990 Паспорт: 6516375921 Адрес места регистрации: Г.СВЕРДЛОВСК СВЕРДЛОВСКАЯ ОБЛ. РОССИЯ Дата постановки: 24.12.2018 Инициатор ареста: ГУ МВД РОССИИ ПО СВЕРДЛОВСКОЙ ОБЛ. ОП №15 УМВД РОССИИ ПО Г.ЕКАТЕРИНБУРГУ Статья: СТ.1581 Ч.0 (Часть 1 статьи 158 УК РФ (Кража) устанавливает ответственность за тайное хищение чужого имущества в виде штрафа до 80 тысяч рублей (или дохода за период до 6 месяцев), обязательных работ до 360 часов, исправительных работ до 1 года, ограничения свободы, принудительных работ, ареста до 4 месяцев либо лишения свободы на срок до двух лет) Уголовный кодекс (страна): РОССИИ Номер УД: 11801650100001268 Категория: ОБВИНЯЕМЫЙ ПОДСУДИМЫЙ СКРЫВШИЙСЯ ОТ СУДА Мера пресечения: ПОДПИСКА О НЕВЫЕЗДЕ Дата установки: 08.08.2019 Установлено кем: ГУ МВД РОССИИ ПО СВЕРДЛОВСКОЙ ОБЛ. Статус: ФЕДЕРАЛЬНЫЙ РОЗЫСК Архив: арх Фио: Карташова Ирина Александровна День рождения: 02.07.1990 Паспорт: 6516375921 Адрес места регистрации: Г.СВЕРДЛОВСК СВЕРДЛОВСКАЯ ОБЛ. РОССИЯ Дата постановки: 08.11.2019 Инициатор ареста: ГУ МВД РОССИИ ПО СВЕРДЛОВСКОЙ ОБЛ. ОП №15 УМВД РОССИИ ПО Г.ЕКАТЕРИНБУРГУ Статья: СТ.1581 Ч.0 (Часть 0 статьи 158 УК РФ (",
+          "text": ""
+        },
+        {
+          "id": "475514d70eeb2111",
+          "type": "file",
+          "x": -1720,
+          "y": 6520,
+          "width": 760,
+          "height": 720,
+          "color": null,
+          "kind": "note",
+          "title": "Личные данные первого мужа СЕСТРЫ МАТИЗА",
+          "slug": "rfekaterinburgdanil-kartashov-aleksandrovichlichnye-dannye-pervogo-muzha-afa8e9",
+          "url": null,
+          "preview": "Фио: Ельшин Александр Александрович, 07.01.1981 Номер: ??? ВК: ??? Одноклассники: ???",
+          "search": "Фио: Ельшин Александр Александрович, 07.01.1981 Номер: ??? ВК: ??? Одноклассники: ???",
+          "text": ""
+        },
+        {
+          "id": "1ba3d6feaa3bcd96",
+          "type": "file",
+          "x": -1720,
+          "y": 3040,
+          "width": 760,
+          "height": 880,
+          "color": null,
+          "kind": "note",
+          "title": "Школа Матиза",
+          "slug": "rfekaterinburgdanil-kartashov-aleksandrovichshkola-matiza-0b1214",
+          "url": null,
+          "preview": "Название 1: Гбоу Свердловской Области Екатеринбургская Школа №1 Название 2: ГКОУ СО Екатеринбургская школа № 1 Адрес: ул. Татищева, 78, Екатеринбург, Свердловская обл., 620000 Сайт: https://xn--1-itbpro4b.xn--p1ai/ Телефон: +83432325550 Почта: esh73@inbox.ru Номер: +73432325550 ВК: Екатеринбургская школа № 1 Директор бюджетного учреждения Фио: Плетенецкая Ол",
+          "search": "Название 1: Гбоу Свердловской Области Екатеринбургская Школа №1 Название 2: ГКОУ СО Екатеринбургская школа № 1 Адрес: ул. Татищева, 78, Екатеринбург, Свердловская обл., 620000 Сайт: https://xn--1-itbpro4b.xn--p1ai/ Телефон: +83432325550 Почта: esh73@inbox.ru Номер: +73432325550 ВК: Екатеринбургская школа № 1 Директор бюджетного учреждения Фио: Плетенецкая Ольга Анатольевна Адрес: здание по адресу ул. Татищева, 78 Телефон: +73432325550 Почта: esh73@inbox.ru Часы приёма: среда с 14.00 до 17.00 Заместитель директора по УВР Фио: Хисматуллина Надежда Филициановна Адрес: здание по адресу ул. Татищева, 78 Телефон: +73432325550",
+          "text": ""
+        },
+        {
+          "id": "b7265d76f42639a3",
+          "type": "file",
+          "x": -1720,
+          "y": 2081,
+          "width": 760,
+          "height": 880,
+          "color": null,
+          "kind": "note",
+          "title": "Класс 11-В",
+          "slug": "rfekaterinburgdanil-kartashov-aleksandrovichklass-11-v-d6cd6b",
+          "url": null,
+          "preview": "Ученики: Данил Карташов Александрович Макар Семышев",
+          "search": "Ученики: Данил Карташов Александрович Макар Семышев",
+          "text": ""
+        },
+        {
+          "id": "163ac17a7772b14c",
+          "type": "file",
+          "x": 360,
+          "y": -120,
+          "width": 225,
+          "height": 400,
+          "color": null,
+          "kind": "image",
+          "title": "Мертвая Сестра Матиза.png",
+          "url": "https://lgd-phantom888.github.io/zoodanilo/vault/%D0%A0%D0%A4/%D0%95%D0%BA%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%BD%D0%B1%D1%83%D1%80%D0%B3/%D0%94%D0%B0%D0%BD%D0%B8%D0%BB%20%D0%9A%D0%B0%D1%80%D1%82%D0%B0%D1%88%D0%BE%D0%B2%20%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80%D0%BE%D0%B2%D0%B8%D1%87/%D0%A4%D0%BE%D1%82%D0%BA%D0%B8/%D0%9C%D0%B5%D1%80%D1%82%D0%B2%D0%B0%D1%8F%20%D0%A1%D0%B5%D1%81%D1%82%D1%80%D0%B0%20%D0%9C%D0%B0%D1%82%D0%B8%D0%B7%D0%B0.png",
+          "preview": "",
+          "text": ""
+        },
+        {
+          "id": "e45fb99902015e5c",
+          "type": "file",
+          "x": 635,
+          "y": -120,
+          "width": 480,
+          "height": 320,
+          "color": null,
+          "kind": "image",
+          "title": "Дед Матиза с сестрой Матиза, предсмертное фото.png",
+          "url": "https://lgd-phantom888.github.io/zoodanilo/vault/%D0%A0%D0%A4/%D0%95%D0%BA%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%BD%D0%B1%D1%83%D1%80%D0%B3/%D0%94%D0%B0%D0%BD%D0%B8%D0%BB%20%D0%9A%D0%B0%D1%80%D1%82%D0%B0%D1%88%D0%BE%D0%B2%20%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80%D0%BE%D0%B2%D0%B8%D1%87/%D0%A4%D0%BE%D1%82%D0%BA%D0%B8/%D0%94%D0%B5%D0%B4%20%D0%9C%D0%B0%D1%82%D0%B8%D0%B7%D0%B0%20%D1%81%20%D1%81%D0%B5%D1%81%D1%82%D1%80%D0%BE%D0%B9%20%D0%9C%D0%B0%D1%82%D0%B8%D0%B7%D0%B0%2C%20%D0%BF%D1%80%D0%B5%D0%B4%D1%81%D0%BC%D0%B5%D1%80%D1%82%D0%BD%D0%BE%D0%B5%20%D1%84%D0%BE%D1%82%D0%BE.png",
+          "preview": "",
+          "text": ""
+        },
+        {
+          "id": "49d5030ef177f4bc",
+          "type": "file",
+          "x": 840,
+          "y": 3640,
+          "width": 760,
+          "height": 880,
+          "color": null,
+          "kind": "note",
+          "title": "Сведения о правонарушениях МАТЬ МАТИЗА",
+          "slug": "rfekaterinburgdanil-kartashov-aleksandrovichsvedeniya-o-pravonarusheniya-c20af9",
+          "url": null,
+          "preview": "ФИО: КАРТАШОВА ОЛЬГА ВИКТОРОВНА День рождения: 18.11.1969 Паспорт: 6505049132 Комментарий: Адм. нарушение А - Фемида Адм. Практика - Фемида Адм. Практика - Статья 20.22. Появление в состоянии опьянения несовершеннолетних, а равно распитие ими алкогольной и спиртосодержащей продукции, потребление ими наркотических средств или психотропных во время беременност",
+          "search": "ФИО: КАРТАШОВА ОЛЬГА ВИКТОРОВНА День рождения: 18.11.1969 Паспорт: 6505049132 Комментарий: Адм. нарушение А - Фемида Адм. Практика - Фемида Адм. Практика - Статья 20.22. Появление в состоянии опьянения несовершеннолетних, а равно распитие ими алкогольной и спиртосодержащей продукции, потребление ими наркотических средств или психотропных во время беременности. Адрес: ЕКАТЕРИНБУРГ СОРТИРОВОЧНАЯ 12 20 Адрес 2: ЕКАТЕРИНБУРГ СОРТИРОВОЧНАЯ 12 20 ФИО: КАРТАШОВА ОЛЬГА ВИКТОРОВНА День рождения: 18.11.1969 Паспорт: 6505049132 Комментарий: Адм. нарушение А - Фемида Адм. Практика - Фемида Адм. Практика - Статья 5.35. Неисполнение родителями или иными законными представителями несовершеннолетних обязанностей по содержанию и воспитанию несовершеннолетних - 13.04.2007 - 15.09.2008 Адрес: ЕКАТЕРИНБУРГ СОРТИРОВОЧНАЯ 12 20 Адрес 2: ЕКАТЕРИНБУРГ СОРТИРОВОЧНАЯ 12 20 ФИО: КАРТАШОВА ОЛЬГА ВИКТОРОВНА День рождения: 18.11.1969 Паспорт: 6505049132 Комментарий: Адм. нарушение А - Фемида Адм. Практика - Фемида Адм. Практика - Статья 5.35. Неисполнение родителями или иными законными представителями несовершеннолетних обязанностей по содержанию и воспитанию несовершеннолетних - 27.06.2006 - 15.09.2008 Адрес: ",
+          "text": ""
+        },
+        {
+          "id": "e57d5119f5805e58",
+          "type": "file",
+          "x": -880,
+          "y": 3040,
+          "width": 760,
+          "height": 880,
+          "color": null,
+          "kind": "note",
+          "title": "Личные данные Матиза",
+          "slug": "rfekaterinburgdanil-kartashov-aleksandrovichlichnye-dannye-matiza-8e1a14",
+          "url": null,
+          "preview": "Фио: Карташов Даниил Александрович Адрес старый: Россия, Свердловская область, Екатеринбург, ул. Ереванская, д 60, кв 138 Адрес: Россия, Свердловская область, Екатеринбург, ул. Фролова, д 23, 9 этаж, кв 122 Номер: +79396091909 Старый телефон: +79680465395 ДР: 26 мар. 2007 (19 лет) ТГ: @Mattiss96 ВК: Mattiss95, Mattiss96 Одноклассники: https://ok.ru/profile/5",
+          "search": "Фио: Карташов Даниил Александрович Адрес старый: Россия, Свердловская область, Екатеринбург, ул. Ереванская, д 60, кв 138 Адрес: Россия, Свердловская область, Екатеринбург, ул. Фролова, д 23, 9 этаж, кв 122 Номер: +79396091909 Старый телефон: +79680465395 ДР: 26 мар. 2007 (19 лет) ТГ: @Mattiss96 ВК: Mattiss95, Mattiss96 Одноклассники: https://ok.ru/profile/588724579840 ИНН: 662341416871 Паспорт: 6506915103 СНИЛС: 09442641677 · 19752380004 Тип полиса ОМС: 6696299723000265 Мед учреждение: ДГКБ 11 Екатеринбург Страховая компания: ООО СМК Урал-Рецепт М Адрес: ВЕРХ-ИСЕТСКИЙ, ЕКАТЕРИНБУРГ, ФРОЛОВА д.21 кв.122",
+          "text": ""
+        },
+        {
+          "id": "7d5cf6fe1d9a4d41",
+          "type": "file",
+          "x": 3180,
+          "y": 5640,
+          "width": 400,
+          "height": 2460,
+          "color": null,
+          "kind": "note",
+          "title": "Загс бабы Матиза и деда Матиза",
+          "slug": "rfekaterinburgdanil-kartashov-aleksandrovichzags-baby-matiza-i-deda-mati-8c19a3",
+          "url": null,
+          "preview": "",
+          "search": "",
+          "text": ""
+        },
+        {
+          "id": "24c7a454c4c4bb4d",
+          "type": "file",
+          "x": 3180,
+          "y": 3640,
+          "width": 400,
+          "height": 1880,
+          "color": null,
+          "kind": "note",
+          "title": "Загс бабы Матиза и деда Матиза",
+          "slug": "rfekaterinburgdanil-kartashov-aleksandrovichzags-baby-matiza-i-deda-mati-8c19a3",
+          "url": null,
+          "preview": "",
+          "search": "",
+          "text": ""
+        },
+        {
+          "id": "7973199af148122c",
+          "type": "file",
+          "x": 3740,
+          "y": 4640,
+          "width": 760,
+          "height": 880,
+          "color": null,
+          "kind": "note",
+          "title": "Личные данные бабы Матиза по материнской линии",
+          "slug": "rfekaterinburgdanil-kartashov-aleksandrovichlichnye-dannye-baby-matiza-p-98e9a0",
+          "url": null,
+          "preview": "Фио: Васенина Галина Александровна ДР: 20.08.1941, 85 лет Паспорт: 6504164227 Снилс: 02578184270 ИНН: 667600904510 Адрес: обл. Свердловская, р-н Байкаловский, с. Елань, ул. Пролетарская, Дом 13 Место работы: ОАО ВУХИН Телефон: +79041786294, +79506481360 2026 г Статус: Пенсионер (неработающий) Адрес (второй дом): БАЙКАЛОВСКИЙ Р-Н, ЕЛАНЬ С, КРАСНАЯ УЛ, (Елань,",
+          "search": "Фио: Васенина Галина Александровна ДР: 20.08.1941, 85 лет Паспорт: 6504164227 Снилс: 02578184270 ИНН: 667600904510 Адрес: обл. Свердловская, р-н Байкаловский, с. Елань, ул. Пролетарская, Дом 13 Место работы: ОАО ВУХИН Телефон: +79041786294, +79506481360 2026 г Статус: Пенсионер (неработающий) Адрес (второй дом): БАЙКАЛОВСКИЙ Р-Н, ЕЛАНЬ С, КРАСНАЯ УЛ, (Елань, улица Октябрьская, д. 27а (район свердловская 623875обл байкаловский))",
+          "text": ""
+        },
+        {
+          "id": "9a2619c235518aa8",
+          "type": "file",
+          "x": 3740,
+          "y": 5640,
+          "width": 760,
+          "height": 880,
+          "color": null,
+          "kind": "note",
+          "title": "Личные данные деда Матиза",
+          "slug": "rfekaterinburgdanil-kartashov-aleksandrovichlichnye-dannye-deda-matiza-42daec",
+          "url": null,
+          "preview": "Фио: Григорий Карташев ВК: https://vk.ru/id208190223 Заметка: Переезд в Украину изменил фио с КарташЕв на КарташОв",
+          "search": "Фио: Григорий Карташев ВК: https://vk.ru/id208190223 Заметка: Переезд в Украину изменил фио с КарташЕв на КарташОв",
+          "text": ""
+        },
+        {
+          "id": "6a8236b1296d82ea",
+          "type": "file",
+          "x": 3740,
+          "y": 3640,
+          "width": 760,
+          "height": 880,
+          "color": null,
+          "kind": "note",
+          "title": "Личные данные деда Матиза по материнской линии",
+          "slug": "rfekaterinburgdanil-kartashov-aleksandrovichlichnye-dannye-deda-matiza-p-01ae94",
+          "url": null,
+          "preview": "Фио: Васенин Александр Викторович ДР: 05.06.1965, 61 год",
+          "search": "Фио: Васенин Александр Викторович ДР: 05.06.1965, 61 год",
+          "text": ""
+        },
+        {
+          "id": "3813aa9d8a7b42d8",
+          "type": "file",
+          "x": 1200,
+          "y": -120,
+          "width": 760,
+          "height": 320,
+          "color": null,
+          "kind": "note",
+          "title": "Личные данные сыновей дяди Матиза",
+          "slug": "rfekaterinburgdanil-kartashov-aleksandrovichlichnye-dannye-synovey-dyadi-db8bff",
+          "url": null,
+          "preview": "Фио: Максим Карташев ВК: https://vk.ru/br1ghton --- Фио: Саша Карташев Школа: Еланская средняя школа '16 ДР: 7 Апреля Номер: +789527331302 ВК: https://vk.ru/id144359686",
+          "search": "Фио: Максим Карташев ВК: https://vk.ru/br1ghton --- Фио: Саша Карташев Школа: Еланская средняя школа '16 ДР: 7 Апреля Номер: +789527331302 ВК: https://vk.ru/id144359686",
+          "text": ""
+        },
+        {
+          "id": "dd3516e01d122161",
+          "type": "file",
+          "x": 2579,
+          "y": -1600,
+          "width": 443,
+          "height": 590,
+          "color": null,
+          "kind": "image",
+          "title": "Pasted image 20261212201937.png",
+          "url": "https://lgd-phantom888.github.io/zoodanilo/vault/%D0%A0%D0%A4/%D0%95%D0%BA%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%BD%D0%B1%D1%83%D1%80%D0%B3/%D0%94%D0%B0%D0%BD%D0%B8%D0%BB%20%D0%9A%D0%B0%D1%80%D1%82%D0%B0%D1%88%D0%BE%D0%B2%20%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80%D0%BE%D0%B2%D0%B8%D1%87/%D0%A4%D0%BE%D1%82%D0%BA%D0%B8/Pasted%20image%2020261212201937.png",
+          "preview": "",
+          "text": ""
+        },
+        {
+          "id": "b4d4a8d6891a4959",
+          "type": "file",
+          "x": 2040,
+          "y": -1600,
+          "width": 443,
+          "height": 590,
+          "color": null,
+          "kind": "image",
+          "title": "Pasted image 20261212201923.png",
+          "url": "https://lgd-phantom888.github.io/zoodanilo/vault/%D0%A0%D0%A4/%D0%95%D0%BA%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%BD%D0%B1%D1%83%D1%80%D0%B3/%D0%94%D0%B0%D0%BD%D0%B8%D0%BB%20%D0%9A%D0%B0%D1%80%D1%82%D0%B0%D1%88%D0%BE%D0%B2%20%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80%D0%BE%D0%B2%D0%B8%D1%87/%D0%A4%D0%BE%D1%82%D0%BA%D0%B8/Pasted%20image%2020261212201923.png",
+          "preview": "",
+          "text": ""
+        },
+        {
+          "id": "d486fad94b93a9af",
+          "type": "file",
+          "x": 840,
+          "y": 5640,
+          "width": 2200,
+          "height": 880,
+          "color": null,
+          "kind": "note",
+          "title": "**Статус:** МЕРТВ",
+          "slug": "rfekaterinburgdanil-kartashov-aleksandrovichlichnye-dannye-ottsa-matiza-e6b8f9",
+          "url": null,
+          "preview": "Фио: Карташов Александр Александрович, 07.01.1981 Номер: ??? ВК: ??? Одноклассники: ??? Статус: МЕРТВ",
+          "search": "Фио: Карташов Александр Александрович, 07.01.1981 Номер: ??? ВК: ??? Одноклассники: ??? Статус: МЕРТВ",
+          "text": ""
+        },
+        {
+          "id": "77d0baef1996f796",
+          "type": "file",
+          "x": 2040,
+          "y": -920,
+          "width": 760,
+          "height": 360,
+          "color": null,
+          "kind": "note",
+          "title": "Личные данные деда Матиза",
+          "slug": "rfekaterinburgdanil-kartashov-aleksandrovichlichnye-dannye-deda-matiza-42daec",
+          "url": null,
+          "preview": "Фио: Григорий Карташев ВК: https://vk.ru/id208190223 Заметка: Переезд в Украину изменил фио с КарташЕв на КарташОв",
+          "search": "Фио: Григорий Карташев ВК: https://vk.ru/id208190223 Заметка: Переезд в Украину изменил фио с КарташЕв на КарташОв",
+          "text": ""
+        },
+        {
+          "id": "add2580d125dbd58",
+          "type": "file",
+          "x": 2880,
+          "y": -920,
+          "width": 540,
+          "height": 360,
+          "color": null,
+          "kind": "image",
+          "title": "Дед Матиза с сестрой Матиза, предсмертное фото.png",
+          "url": "https://lgd-phantom888.github.io/zoodanilo/vault/%D0%A0%D0%A4/%D0%95%D0%BA%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%BD%D0%B1%D1%83%D1%80%D0%B3/%D0%94%D0%B0%D0%BD%D0%B8%D0%BB%20%D0%9A%D0%B0%D1%80%D1%82%D0%B0%D1%88%D0%BE%D0%B2%20%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80%D0%BE%D0%B2%D0%B8%D1%87/%D0%A4%D0%BE%D1%82%D0%BA%D0%B8/%D0%94%D0%B5%D0%B4%20%D0%9C%D0%B0%D1%82%D0%B8%D0%B7%D0%B0%20%D1%81%20%D1%81%D0%B5%D1%81%D1%82%D1%80%D0%BE%D0%B9%20%D0%9C%D0%B0%D1%82%D0%B8%D0%B7%D0%B0%2C%20%D0%BF%D1%80%D0%B5%D0%B4%D1%81%D0%BC%D0%B5%D1%80%D1%82%D0%BD%D0%BE%D0%B5%20%D1%84%D0%BE%D1%82%D0%BE.png",
+          "preview": "",
+          "text": ""
+        },
+        {
+          "id": "b55d4d529c016f60",
+          "type": "file",
+          "x": 2040,
+          "y": -490,
+          "width": 760,
+          "height": 290,
+          "color": null,
+          "kind": "note",
+          "title": "Личные данные бабы Матиза по материнской линии",
+          "slug": "rfekaterinburgdanil-kartashov-aleksandrovichlichnye-dannye-baby-matiza-p-98e9a0",
+          "url": null,
+          "preview": "Фио: Васенина Галина Александровна ДР: 20.08.1941, 85 лет Паспорт: 6504164227 Снилс: 02578184270 ИНН: 667600904510 Адрес: обл. Свердловская, р-н Байкаловский, с. Елань, ул. Пролетарская, Дом 13 Место работы: ОАО ВУХИН Телефон: +79041786294, +79506481360 2026 г Статус: Пенсионер (неработающий) Адрес (второй дом): БАЙКАЛОВСКИЙ Р-Н, ЕЛАНЬ С, КРАСНАЯ УЛ, (Елань,",
+          "search": "Фио: Васенина Галина Александровна ДР: 20.08.1941, 85 лет Паспорт: 6504164227 Снилс: 02578184270 ИНН: 667600904510 Адрес: обл. Свердловская, р-н Байкаловский, с. Елань, ул. Пролетарская, Дом 13 Место работы: ОАО ВУХИН Телефон: +79041786294, +79506481360 2026 г Статус: Пенсионер (неработающий) Адрес (второй дом): БАЙКАЛОВСКИЙ Р-Н, ЕЛАНЬ С, КРАСНАЯ УЛ, (Елань, улица Октябрьская, д. 27а (район свердловская 623875обл байкаловский))",
+          "text": ""
+        },
+        {
+          "id": "513d194920fd743d",
+          "type": "file",
+          "x": 3163,
+          "y": -360,
+          "width": 400,
+          "height": 400,
+          "color": null,
+          "kind": "image",
+          "title": "Pasted image 20261213140144.png",
+          "url": "https://lgd-phantom888.github.io/zoodanilo/vault/%D0%A0%D0%A4/%D0%95%D0%BA%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%BD%D0%B1%D1%83%D1%80%D0%B3/%D0%94%D0%B0%D0%BD%D0%B8%D0%BB%20%D0%9A%D0%B0%D1%80%D1%82%D0%B0%D1%88%D0%BE%D0%B2%20%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80%D0%BE%D0%B2%D0%B8%D1%87/%D0%A4%D0%BE%D1%82%D0%BA%D0%B8/Pasted%20image%2020261213140144.png",
+          "preview": "",
+          "text": ""
+        },
+        {
+          "id": "904f0a8034e542e7",
+          "type": "file",
+          "x": 3480,
+          "y": -920,
+          "width": 480,
+          "height": 360,
+          "color": null,
+          "kind": "image",
+          "title": "Фотография с Матизом.png",
+          "url": "https://lgd-phantom888.github.io/zoodanilo/vault/%D0%A0%D0%A4/%D0%95%D0%BA%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%BD%D0%B1%D1%83%D1%80%D0%B3/%D0%94%D0%B0%D0%BD%D0%B8%D0%BB%20%D0%9A%D0%B0%D1%80%D1%82%D0%B0%D1%88%D0%BE%D0%B2%20%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80%D0%BE%D0%B2%D0%B8%D1%87/%D0%A4%D0%BE%D1%82%D0%BA%D0%B8/%D0%A4%D0%BE%D1%82%D0%BE%D0%B3%D1%80%D0%B0%D1%84%D0%B8%D1%8F%20%D1%81%20%D0%9C%D0%B0%D1%82%D0%B8%D0%B7%D0%BE%D0%BC.png",
+          "preview": "",
+          "text": ""
+        },
+        {
+          "id": "e59a08ae361d8d3b",
+          "type": "file",
+          "x": 840,
+          "y": 4640,
+          "width": 2200,
+          "height": 880,
+          "color": null,
+          "kind": "note",
+          "title": "Личные данные матери Матиза",
+          "slug": "rfekaterinburgdanil-kartashov-aleksandrovichlichnye-dannye-materi-matiza-ff4ca7",
+          "url": null,
+          "preview": "Фио: Карташова Ольга Викторовна ДР: 18 ноября 1969г Адрес: Свердловская обл, г Екатеринбург, ул Фролова,23,122 Номер: +79045402003 ВК: https://vk.ru/id864439567?from=gifts Одноклассники: https://ok.ru/profile/570522534772 Одноклассники: https://ok.ru/profile/595621300491 МАКС: https://max.me/+79045402003 ТИКТОК: https://tiktok.com/@6804434496810484741 Паспор",
+          "search": "Фио: Карташова Ольга Викторовна ДР: 18 ноября 1969г Адрес: Свердловская обл, г Екатеринбург, ул Фролова,23,122 Номер: +79045402003 ВК: https://vk.ru/id864439567?from=gifts Одноклассники: https://ok.ru/profile/570522534772 Одноклассники: https://ok.ru/profile/595621300491 МАКС: https://max.me/+79045402003 ТИКТОК: https://tiktok.com/@6804434496810484741 Паспорт: 6515077279 ИНН: 665900866170 Снилс: 07688600715 Тип полиса ОМС: 6648030881000683 Мед учреждение: ЦГБ 3 Екатеринбург Страховая компания: ООО СМК Урал-Рецепт М Почты: sergejmontaj380@gmail.com kartashova801@gmail.com kartahova801@gmail.com Поездки: Адрес 1: Откуда: Фролова ул.,Екатеринбург/, 231 Куда: Ильича ул.,Екатеринбург/, 17",
+          "text": ""
+        },
+        {
+          "id": "14f82cc964555074",
+          "type": "file",
+          "x": 3120,
+          "y": -1600,
+          "width": 443,
+          "height": 590,
+          "color": null,
+          "kind": "image",
+          "title": "Pasted image 20261212201955.png",
+          "url": "https://lgd-phantom888.github.io/zoodanilo/vault/%D0%A0%D0%A4/%D0%95%D0%BA%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%BD%D0%B1%D1%83%D1%80%D0%B3/%D0%94%D0%B0%D0%BD%D0%B8%D0%BB%20%D0%9A%D0%B0%D1%80%D1%82%D0%B0%D1%88%D0%BE%D0%B2%20%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80%D0%BE%D0%B2%D0%B8%D1%87/%D0%A4%D0%BE%D1%82%D0%BA%D0%B8/Pasted%20image%2020261212201955.png",
+          "preview": "",
+          "text": ""
+        },
+        {
+          "id": "dee5bd1f0f9dbbe8",
+          "type": "file",
+          "x": 3660,
+          "y": -1600,
+          "width": 443,
+          "height": 590,
+          "color": null,
+          "kind": "image",
+          "title": "Pasted image 20261212202008.png",
+          "url": "https://lgd-phantom888.github.io/zoodanilo/vault/%D0%A0%D0%A4/%D0%95%D0%BA%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%BD%D0%B1%D1%83%D1%80%D0%B3/%D0%94%D0%B0%D0%BD%D0%B8%D0%BB%20%D0%9A%D0%B0%D1%80%D1%82%D0%B0%D1%88%D0%BE%D0%B2%20%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80%D0%BE%D0%B2%D0%B8%D1%87/%D0%A4%D0%BE%D1%82%D0%BA%D0%B8/Pasted%20image%2020261212202008.png",
+          "preview": "",
+          "text": ""
+        },
+        {
+          "id": "1b75ab2f96fa6fbd",
+          "type": "file",
+          "x": 1200,
+          "y": -490,
+          "width": 760,
+          "height": 290,
+          "color": null,
+          "kind": "note",
+          "title": "Личные данные дяди Матиза",
+          "slug": "rfekaterinburgdanil-kartashov-aleksandrovichlichnye-dannye-dyadi-matiza-620475",
+          "url": null,
+          "preview": "Фио: Сергей Карташев ДР: 30 декабря Воинслужб: 57330 0РВБ-БТ Срок воинслужб: 2005-2007 Номер: +789024411462 ВК: https://vk.ru/id122195316 Одноклассники: https://ok.ru/profile/373998438674/photos",
+          "search": "Фио: Сергей Карташев ДР: 30 декабря Воинслужб: 57330 0РВБ-БТ Срок воинслужб: 2005-2007 Номер: +789024411462 ВК: https://vk.ru/id122195316 Одноклассники: https://ok.ru/profile/373998438674/photos",
+          "text": ""
+        },
+        {
+          "id": "76aadea20da214c6",
+          "type": "file",
+          "x": 360,
+          "y": -360,
+          "width": 760,
+          "height": 160,
+          "color": null,
+          "kind": "note",
+          "title": "Личные данные сестры Матиза",
+          "slug": "rfekaterinburgdanil-kartashov-aleksandrovichlichnye-dannye-sestry-matiza-19d1a0",
+          "url": null,
+          "preview": "ВК: https://vk.ru/foxoscorp909 Фио: Карташова Ирина Александровна Дата рождения: 02.07.1990, 36 лет В ЗАГС указано событие «Смерть» Дата смерти в записи: 06.04.2021 Причины смерти в записях: - B22.0Болезнь, вызванная ВИЧ, с проявлениями энцефалопатии - 1C62.3Болезнь, вызванная ВИЧ, клиническая стадия 4, без упоминания о туберкулезе или малярии Паспорт: 65200",
+          "search": "ВК: https://vk.ru/foxoscorp909 Фио: Карташова Ирина Александровна Дата рождения: 02.07.1990, 36 лет В ЗАГС указано событие «Смерть» Дата смерти в записи: 06.04.2021 Причины смерти в записях: - B22.0Болезнь, вызванная ВИЧ, с проявлениями энцефалопатии - 1C62.3Болезнь, вызванная ВИЧ, клиническая стадия 4, без упоминания о туберкулезе или малярии Паспорт: 6520013232 Телефон: 79271959883 СНИЛС: 09590546710 ИНН: 667802729187 Машина: AUDI A6, H070HK36, WAUZZZ4BZWN107749, 2022",
+          "text": ""
+        },
+        {
+          "id": "aeda1038be5cdc53",
+          "type": "file",
+          "x": 360,
+          "y": -920,
+          "width": 760,
+          "height": 480,
+          "color": null,
+          "kind": "note",
+          "title": "Личные данные брата Матиза",
+          "slug": "rfekaterinburgdanil-kartashov-aleksandrovichlichnye-dannye-brata-matiza-aae7b0",
+          "url": null,
+          "preview": "Фио: Карташов Сергей Александрович Адрес: Россия, Свердловская область, Екатеринбург, улица Ереванская, д. 60, корп. 25, кв. 138 Адрес 2: Екатеринбург ул Сортировочная дом 12 кв 20, подъезд 1, этаж 9 (Старый адрес) ДР: 09.04.1987 Телефоны: +79321220808, +79506425498, +79533810808 ВК: https://vk.ru/id31978474 Скайп: skype:devil666heart666?call Одноклассники: ",
+          "search": "Фио: Карташов Сергей Александрович Адрес: Россия, Свердловская область, Екатеринбург, улица Ереванская, д. 60, корп. 25, кв. 138 Адрес 2: Екатеринбург ул Сортировочная дом 12 кв 20, подъезд 1, этаж 9 (Старый адрес) ДР: 09.04.1987 Телефоны: +79321220808, +79506425498, +79533810808 ВК: https://vk.ru/id31978474 Скайп: skype:devil666heart666?call Одноклассники: https://ok.ru/profile/493937831977 Почты: sergejmontaj380@gmail.com devilheart@eka-net.ru (пароль ghbdtn666) SERGEJ.KARTASOV.1987.04.09@RAMBLER.RU Номер карты: ~~5321304667300898~~ НОВЫЙ НОМЕР: 7083373207242784295 Паспорт: 6507060334 ИНН: 665904861254 СНИЛС: 09590546609 Выдан: ГУ МВД РОССИИ ПО СВЕРДЛОВСКОЙ ОБЛ. Код подразделения: 660-005 Работа: ~~Электрик~~ (НЕ РАБОТАЕТ/ПЕНСИОНЕР 2020–2026) Школа: №83 Екатеринбург Фейсбук: https://www.facebook.com/profile.php?id=100028191466182 Телефон(устройство): Infinix Note 40 Pro",
+          "text": ""
+        },
+        {
+          "id": "922cc10c0c643c6d",
+          "type": "file",
+          "x": 1200,
+          "y": -920,
+          "width": 760,
+          "height": 360,
+          "color": null,
+          "kind": "note",
+          "title": "**Статус:** МЕРТВ",
+          "slug": "rfekaterinburgdanil-kartashov-aleksandrovichlichnye-dannye-ottsa-matiza-e6b8f9",
+          "url": null,
+          "preview": "Фио: Карташов Александр Александрович, 07.01.1981 Номер: ??? ВК: ??? Одноклассники: ??? Статус: МЕРТВ",
+          "search": "Фио: Карташов Александр Александрович, 07.01.1981 Номер: ??? ВК: ??? Одноклассники: ??? Статус: МЕРТВ",
+          "text": ""
+        },
+        {
+          "id": "9c16ba0c70328709",
+          "type": "file",
+          "x": 840,
+          "y": 6600,
+          "width": 780,
+          "height": 520,
+          "color": null,
+          "kind": "note",
+          "title": "Кейс фотографий отца Матиза",
+          "slug": "rfekaterinburgdanil-kartashov-aleksandrovichkeys-fotografiy-ottsa-matiza-0f2e61",
+          "url": null,
+          "preview": "",
+          "search": "",
+          "text": ""
+        },
+        {
+          "id": "8e0c49ff800580cb",
+          "type": "file",
+          "x": 840,
+          "y": 7220,
+          "width": 2200,
+          "height": 880,
+          "color": null,
+          "kind": "note",
+          "title": "Личные данные дяди Матиза",
+          "slug": "rfekaterinburgdanil-kartashov-aleksandrovichlichnye-dannye-dyadi-matiza-620475",
+          "url": null,
+          "preview": "Фио: Сергей Карташев ДР: 30 декабря Воинслужб: 57330 0РВБ-БТ Срок воинслужб: 2005-2007 Номер: +789024411462 ВК: https://vk.ru/id122195316 Одноклассники: https://ok.ru/profile/373998438674/photos",
+          "search": "Фио: Сергей Карташев ДР: 30 декабря Воинслужб: 57330 0РВБ-БТ Срок воинслужб: 2005-2007 Номер: +789024411462 ВК: https://vk.ru/id122195316 Одноклассники: https://ok.ru/profile/373998438674/photos",
+          "text": ""
+        },
+        {
+          "id": "11fd8b130d49acad",
+          "type": "file",
+          "x": 1640,
+          "y": 3640,
+          "width": 620,
+          "height": 880,
+          "color": null,
+          "kind": "note",
+          "title": "Кейс фотографий мамы Матиза",
+          "slug": "rfekaterinburgdanil-kartashov-aleksandrovichkeys-fotografiy-mamy-matiza-f00f1e",
+          "url": null,
+          "preview": "",
+          "search": "",
+          "text": ""
+        },
+        {
+          "id": "cbac185a9413604b",
+          "type": "file",
+          "x": 2300,
+          "y": 3640,
+          "width": 740,
+          "height": 880,
+          "color": null,
+          "kind": "note",
+          "title": "Личные данные нового ебыря матери Матиза",
+          "slug": "rfekaterinburgdanil-kartashov-aleksandrovichlichnye-dannye-novogo-ebyrya-cd2fe4",
+          "url": null,
+          "preview": "Фио: Кропачев Игорь Валерьевич ДР: 17.10.1964 Адрес: обл. Свердловская, г. Екатеринбург, ул. Фролова, Дом 23, Квартира 122 ИНН: 665804703416 СНИЛС: 02182642323 Паспорт: 6511221543 КЕМ ВЫДАН: ВЕРХ-ИСЕТСКИЙ РУВД Г. ЕКАТЕРИНБУРГА 2003-12-29 МЕСТО РОЖДЕНИЯ: СССР, гор. Свердловск ТИП АДРЕСА: регистрация ТЕЛЕФОН: +79251523491, +79045473612 НОМЕР КАРТЫ: 52117867502",
+          "search": "Фио: Кропачев Игорь Валерьевич ДР: 17.10.1964 Адрес: обл. Свердловская, г. Екатеринбург, ул. Фролова, Дом 23, Квартира 122 ИНН: 665804703416 СНИЛС: 02182642323 Паспорт: 6511221543 КЕМ ВЫДАН: ВЕРХ-ИСЕТСКИЙ РУВД Г. ЕКАТЕРИНБУРГА 2003-12-29 МЕСТО РОЖДЕНИЯ: СССР, гор. Свердловск ТИП АДРЕСА: регистрация ТЕЛЕФОН: +79251523491, +79045473612 НОМЕР КАРТЫ: 5211786750245613 (истекла 2017) НОМЕР КАРТЫ: 5211782678704682 (истекла 2023) Мать матиза осталась без хаты, она переехала к нему чтобы с ним ебаться и получить халявную квартиру.",
+          "text": ""
+        },
+        {
+          "id": "9fa09657bf5eb81b",
+          "type": "file",
+          "x": 2280,
+          "y": 8200,
+          "width": 760,
+          "height": 760,
+          "color": null,
+          "kind": "note",
+          "title": "Личные данные сыновей дяди Матиза",
+          "slug": "rfekaterinburgdanil-kartashov-aleksandrovichlichnye-dannye-synovey-dyadi-db8bff",
+          "url": null,
+          "preview": "Фио: Максим Карташев ВК: https://vk.ru/br1ghton --- Фио: Саша Карташев Школа: Еланская средняя школа '16 ДР: 7 Апреля Номер: +789527331302 ВК: https://vk.ru/id144359686",
+          "search": "Фио: Максим Карташев ВК: https://vk.ru/br1ghton --- Фио: Саша Карташев Школа: Еланская средняя школа '16 ДР: 7 Апреля Номер: +789527331302 ВК: https://vk.ru/id144359686",
+          "text": ""
+        },
+        {
+          "id": "1a4f30e85cbad63e",
+          "type": "file",
+          "x": 1200,
+          "y": -1600,
+          "width": 760,
+          "height": 590,
+          "color": null,
+          "kind": "note",
+          "title": "Личные данные матери Матиза",
+          "slug": "rfekaterinburgdanil-kartashov-aleksandrovichlichnye-dannye-materi-matiza-ff4ca7",
+          "url": null,
+          "preview": "Фио: Карташова Ольга Викторовна ДР: 18 ноября 1969г Адрес: Свердловская обл, г Екатеринбург, ул Фролова,23,122 Номер: +79045402003 ВК: https://vk.ru/id864439567?from=gifts Одноклассники: https://ok.ru/profile/570522534772 Одноклассники: https://ok.ru/profile/595621300491 МАКС: https://max.me/+79045402003 ТИКТОК: https://tiktok.com/@6804434496810484741 Паспор",
+          "search": "Фио: Карташова Ольга Викторовна ДР: 18 ноября 1969г Адрес: Свердловская обл, г Екатеринбург, ул Фролова,23,122 Номер: +79045402003 ВК: https://vk.ru/id864439567?from=gifts Одноклассники: https://ok.ru/profile/570522534772 Одноклассники: https://ok.ru/profile/595621300491 МАКС: https://max.me/+79045402003 ТИКТОК: https://tiktok.com/@6804434496810484741 Паспорт: 6515077279 ИНН: 665900866170 Снилс: 07688600715 Тип полиса ОМС: 6648030881000683 Мед учреждение: ЦГБ 3 Екатеринбург Страховая компания: ООО СМК Урал-Рецепт М Почты: sergejmontaj380@gmail.com kartashova801@gmail.com kartahova801@gmail.com Поездки: Адрес 1: Откуда: Фролова ул.,Екатеринбург/, 231 Куда: Ильича ул.,Екатеринбург/, 17",
+          "text": ""
+        },
+        {
+          "id": "d74ebecd9d8cd8c2",
+          "type": "file",
+          "x": 360,
+          "y": -1600,
+          "width": 760,
+          "height": 590,
+          "color": null,
+          "kind": "note",
+          "title": "Личные данные Матиза",
+          "slug": "rfekaterinburgdanil-kartashov-aleksandrovichlichnye-dannye-matiza-8e1a14",
+          "url": null,
+          "preview": "Фио: Карташов Даниил Александрович Адрес старый: Россия, Свердловская область, Екатеринбург, ул. Ереванская, д 60, кв 138 Адрес: Россия, Свердловская область, Екатеринбург, ул. Фролова, д 23, 9 этаж, кв 122 Номер: +79396091909 Старый телефон: +79680465395 ДР: 26 мар. 2007 (19 лет) ТГ: @Mattiss96 ВК: Mattiss95, Mattiss96 Одноклассники: https://ok.ru/profile/5",
+          "search": "Фио: Карташов Даниил Александрович Адрес старый: Россия, Свердловская область, Екатеринбург, ул. Ереванская, д 60, кв 138 Адрес: Россия, Свердловская область, Екатеринбург, ул. Фролова, д 23, 9 этаж, кв 122 Номер: +79396091909 Старый телефон: +79680465395 ДР: 26 мар. 2007 (19 лет) ТГ: @Mattiss96 ВК: Mattiss95, Mattiss96 Одноклассники: https://ok.ru/profile/588724579840 ИНН: 662341416871 Паспорт: 6506915103 СНИЛС: 09442641677 · 19752380004 Тип полиса ОМС: 6696299723000265 Мед учреждение: ДГКБ 11 Екатеринбург Страховая компания: ООО СМК Урал-Рецепт М Адрес: ВЕРХ-ИСЕТСКИЙ, ЕКАТЕРИНБУРГ, ФРОЛОВА д.21 кв.122",
+          "text": ""
+        },
+        {
+          "id": "533b0f484cc7b3ef",
+          "type": "file",
+          "x": 360,
+          "y": -1920,
+          "width": 760,
+          "height": 241,
+          "color": null,
+          "kind": "note",
+          "title": "Класс 11-В",
+          "slug": "rfekaterinburgdanil-kartashov-aleksandrovichklass-11-v-d6cd6b",
+          "url": null,
+          "preview": "Ученики: Данил Карташов Александрович Макар Семышев",
+          "search": "Ученики: Данил Карташов Александрович Макар Семышев",
+          "text": ""
+        }
+      ],
+      "edges": [
+        {
+          "id": "17fcfeacd8734235",
+          "from": "922cc10c0c643c6d",
+          "to": "d74ebecd9d8cd8c2",
+          "fromSide": "left",
+          "toSide": "right"
+        },
+        {
+          "id": "972fbaf643491a98",
+          "from": "1a4f30e85cbad63e",
+          "to": "d74ebecd9d8cd8c2",
+          "fromSide": "left",
+          "toSide": "right"
+        },
+        {
+          "id": "3837ca74f94bc7f6",
+          "from": "aeda1038be5cdc53",
+          "to": "d74ebecd9d8cd8c2",
+          "fromSide": "top",
+          "toSide": "bottom"
+        },
+        {
+          "id": "afa7bf69b25b4724",
+          "from": "1a4f30e85cbad63e",
+          "to": "aeda1038be5cdc53",
+          "fromSide": "left",
+          "toSide": "right"
+        },
+        {
+          "id": "16f00eff5a8bb132",
+          "from": "922cc10c0c643c6d",
+          "to": "aeda1038be5cdc53",
+          "fromSide": "left",
+          "toSide": "right"
+        },
+        {
+          "id": "ef7fbc022426d281",
+          "from": "76aadea20da214c6",
+          "to": "aeda1038be5cdc53",
+          "fromSide": "top",
+          "toSide": "bottom"
+        },
+        {
+          "id": "74326bfddfbd3098",
+          "from": "76aadea20da214c6",
+          "to": "d74ebecd9d8cd8c2",
+          "fromSide": "left",
+          "toSide": "left"
+        },
+        {
+          "id": "8ae1c96878c39c92",
+          "from": "1b75ab2f96fa6fbd",
+          "to": "d74ebecd9d8cd8c2",
+          "fromSide": "left",
+          "toSide": "right"
+        },
+        {
+          "id": "f76da0236a137539",
+          "from": "1b75ab2f96fa6fbd",
+          "to": "3813aa9d8a7b42d8",
+          "fromSide": "bottom",
+          "toSide": "top"
+        },
+        {
+          "id": "95aafbe7af9db581",
+          "from": "b55d4d529c016f60",
+          "to": "1b75ab2f96fa6fbd",
+          "fromSide": "left",
+          "toSide": "right"
+        },
+        {
+          "id": "a7ac0205d8e8d142",
+          "from": "77d0baef1996f796",
+          "to": "922cc10c0c643c6d",
+          "fromSide": "left",
+          "toSide": "right"
+        },
+        {
+          "id": "0cfe8697a5e1b09d",
+          "from": "77d0baef1996f796",
+          "to": "1b75ab2f96fa6fbd",
+          "fromSide": "left",
+          "toSide": "right"
+        },
+        {
+          "id": "690ab1a0f8f1b339",
+          "from": "b55d4d529c016f60",
+          "to": "922cc10c0c643c6d",
+          "fromSide": "left",
+          "toSide": "right"
+        },
+        {
+          "id": "7f602d74b86b11c4",
+          "from": "77d0baef1996f796",
+          "to": "add2580d125dbd58",
+          "fromSide": "right",
+          "toSide": "left"
+        },
+        {
+          "id": "982e872317380044",
+          "from": "add2580d125dbd58",
+          "to": "904f0a8034e542e7",
+          "fromSide": "right",
+          "toSide": "left"
+        },
+        {
+          "id": "06faede8d7a74d8c",
+          "from": "76aadea20da214c6",
+          "to": "163ac17a7772b14c",
+          "fromSide": "bottom",
+          "toSide": "top"
+        },
+        {
+          "id": "64ab3fe40ad58275",
+          "from": "d74ebecd9d8cd8c2",
+          "to": "533b0f484cc7b3ef",
+          "fromSide": "top",
+          "toSide": "bottom"
+        },
+        {
+          "id": "db09f9d25003e27e",
+          "from": "533b0f484cc7b3ef",
+          "to": "687591873804f09f",
+          "fromSide": "top",
+          "toSide": "bottom"
+        },
+        {
+          "id": "4ec3ca2dbe092129",
+          "from": "1a4f30e85cbad63e",
+          "to": "4dd9e020bc6d4c52",
+          "fromSide": "right",
+          "toSide": "left"
+        },
+        {
+          "id": "0dfe4d0560660992",
+          "from": "76aadea20da214c6",
+          "to": "e45fb99902015e5c",
+          "fromSide": "bottom",
+          "toSide": "top"
+        },
+        {
+          "id": "6fb3b2a60a62480d",
+          "from": "95c6be502aa7c1a8",
+          "to": "6cb584e1657d144a",
+          "fromSide": "left",
+          "toSide": "right"
+        },
+        {
+          "id": "b29e519de3f21a6a",
+          "from": "a832654e521b571d",
+          "to": "95c6be502aa7c1a8",
+          "fromSide": "left",
+          "toSide": "right"
+        },
+        {
+          "id": "5fb2e164b690d6f3",
+          "from": "e57d5119f5805e58",
+          "to": "9ae82aa670c4ed9e",
+          "fromSide": "bottom",
+          "toSide": "top"
+        },
+        {
+          "id": "82a980387a59a48a",
+          "from": "e57d5119f5805e58",
+          "to": "1ba3d6feaa3bcd96",
+          "fromSide": "left",
+          "toSide": "right"
+        },
+        {
+          "id": "e129cb5537c16f20",
+          "from": "9ae82aa670c4ed9e",
+          "to": "27f6a0feec86ea56",
+          "fromSide": "left",
+          "toSide": "right"
+        },
+        {
+          "id": "d346124555fceac5",
+          "from": "a832654e521b571d",
+          "to": "e0650e5e4fe8fedd",
+          "fromSide": "left",
+          "toSide": "right"
+        },
+        {
+          "id": "b55e7281c81a7f35",
+          "from": "dbcc2a447fa48a5b",
+          "to": "e57d5119f5805e58",
+          "fromSide": "left",
+          "toSide": "right"
+        },
+        {
+          "id": "7414739401a65a4d",
+          "from": "dbcc2a447fa48a5b",
+          "to": "9ae82aa670c4ed9e",
+          "fromSide": "left",
+          "toSide": "right"
+        },
+        {
+          "id": "a7c703875c49166d",
+          "from": "dbcc2a447fa48a5b",
+          "to": "a832654e521b571d",
+          "fromSide": "left",
+          "toSide": "right"
+        },
+        {
+          "id": "9c9ce59c7b105cc6",
+          "from": "dbcc2a447fa48a5b",
+          "to": "a832654e521b571d",
+          "fromSide": "left",
+          "toSide": "bottom"
+        },
+        {
+          "id": "2cbabadb0b8782b9",
+          "from": "dbcc2a447fa48a5b",
+          "to": "e59a08ae361d8d3b",
+          "fromSide": "right",
+          "toSide": "left"
+        },
+        {
+          "id": "609bb88e11fb5d94",
+          "from": "dbcc2a447fa48a5b",
+          "to": "d486fad94b93a9af",
+          "fromSide": "right",
+          "toSide": "left"
+        },
+        {
+          "id": "1451004bc0985142",
+          "from": "e59a08ae361d8d3b",
+          "to": "49d5030ef177f4bc",
+          "fromSide": "top",
+          "toSide": "bottom"
+        },
+        {
+          "id": "80b991381d759ae2",
+          "from": "7d5cf6fe1d9a4d41",
+          "to": "d486fad94b93a9af",
+          "fromSide": "left",
+          "toSide": "right"
+        },
+        {
+          "id": "fb89b23bec07b02c",
+          "from": "24c7a454c4c4bb4d",
+          "to": "e59a08ae361d8d3b",
+          "fromSide": "left",
+          "toSide": "right"
+        },
+        {
+          "id": "a842ec22b9fdd70e",
+          "from": "7973199af148122c",
+          "to": "24c7a454c4c4bb4d",
+          "fromSide": "left",
+          "toSide": "right"
+        },
+        {
+          "id": "eb4a712cef2c2009",
+          "from": "9a2619c235518aa8",
+          "to": "7d5cf6fe1d9a4d41",
+          "fromSide": "left",
+          "toSide": "right"
+        },
+        {
+          "id": "b2a1c81a4c944eac",
+          "from": "1ba3d6feaa3bcd96",
+          "to": "b7265d76f42639a3",
+          "fromSide": "top",
+          "toSide": "bottom"
+        },
+        {
+          "id": "00c5e12fd393db6c",
+          "from": "7d5cf6fe1d9a4d41",
+          "to": "8e0c49ff800580cb",
+          "fromSide": "left",
+          "toSide": "right"
+        },
+        {
+          "id": "476c9baada07c953",
+          "from": "8e0c49ff800580cb",
+          "to": "9fa09657bf5eb81b",
+          "fromSide": "bottom",
+          "toSide": "top"
+        },
+        {
+          "id": "0e5720edb31b68ca",
+          "from": "b7265d76f42639a3",
+          "to": "f9b570038cb9fbcb",
+          "fromSide": "left",
+          "toSide": "right"
+        },
+        {
+          "id": "2b71192636345a37",
+          "from": "f9b570038cb9fbcb",
+          "to": "ac1460563e617301",
+          "fromSide": "left",
+          "toSide": "right"
+        },
+        {
+          "id": "375253993fb6142e",
+          "from": "d486fad94b93a9af",
+          "to": "9c16ba0c70328709",
+          "fromSide": "bottom",
+          "toSide": "top"
+        },
+        {
+          "id": "151939550bd8f885",
+          "from": "e59a08ae361d8d3b",
+          "to": "11fd8b130d49acad",
+          "fromSide": "top",
+          "toSide": "bottom"
+        },
+        {
+          "id": "19b6d539014dbc14",
+          "from": "a832654e521b571d",
+          "to": "475514d70eeb2111",
+          "fromSide": "left",
+          "toSide": "right"
+        },
+        {
+          "id": "a704ca6793fcb46b",
+          "from": "475514d70eeb2111",
+          "to": "b083d5b13e32c4b1",
+          "fromSide": "left",
+          "toSide": "right"
+        },
+        {
+          "id": "58badba9ab3c2593",
+          "from": "24c7a454c4c4bb4d",
+          "to": "6a8236b1296d82ea",
+          "fromSide": "right",
+          "toSide": "left"
+        },
+        {
+          "id": "4ad0c02085331f81",
+          "from": "e59a08ae361d8d3b",
+          "to": "cbac185a9413604b",
+          "fromSide": "top",
+          "toSide": "bottom"
+        },
+        {
+          "id": "b12e8a7df7e9d1c0",
+          "from": "ce43f286a52cba56",
+          "to": "749dbbd3277e7b77",
+          "fromSide": "right",
+          "toSide": "left"
+        },
+        {
+          "id": "49bcf369bda5ffba",
+          "from": "d6c0ccb118c5153a",
+          "to": "749dbbd3277e7b77",
+          "fromSide": "right",
+          "toSide": "left"
+        },
+        {
+          "id": "2fad287ddebe8cd4",
+          "from": "749dbbd3277e7b77",
+          "to": "395dd48d4c9f5ce4",
+          "fromSide": "right",
+          "toSide": "left"
+        },
+        {
+          "id": "7a1ec52168459a3a",
+          "from": "749dbbd3277e7b77",
+          "to": "f9b570038cb9fbcb",
+          "fromSide": "right",
+          "toSide": "top"
+        }
+      ],
+      "bounds": {
+        "x": -4360,
+        "y": -2680,
+        "width": 8980,
+        "height": 11760
+      },
+      "stats": {
+        "nodes": 53,
+        "edges": 52,
+        "notes": 42,
+        "media": 9
+      }
+    },
     "rfekaterinburgdanil-kartashov-aleksandrovichdrevo-pidafilskogo-roda-e49228": {
       "slug": "rfekaterinburgdanil-kartashov-aleksandrovichdrevo-pidafilskogo-roda-e49228",
       "title": "Древо пидафильского рода",
@@ -1194,8 +2462,8 @@
           "title": "Личные данные Матиза",
           "slug": "rfekaterinburgdanil-kartashov-aleksandrovichlichnye-dannye-matiza-8e1a14",
           "url": null,
-          "preview": "Фио: Карташов Даниил Александрович Адрес старый: Россия, Свердловская область, Екатеринбург, ул. Ереванская, д 60, кв 138 Адрес: Россия, Свердловская область, Екатеринбург, ул. Фролова, д 21, 9 этаж, кв 122 Номер: +79396091909 Старый телефон: +79680465395 ДР: 26 мар. 2007 (19 лет) ТГ: @Mattiss96 ВК: Mattiss95, Mattiss96 Одноклассники: https://ok.ru/profile/5",
-          "search": "Фио: Карташов Даниил Александрович Адрес старый: Россия, Свердловская область, Екатеринбург, ул. Ереванская, д 60, кв 138 Адрес: Россия, Свердловская область, Екатеринбург, ул. Фролова, д 21, 9 этаж, кв 122 Номер: +79396091909 Старый телефон: +79680465395 ДР: 26 мар. 2007 (19 лет) ТГ: @Mattiss96 ВК: Mattiss95, Mattiss96 Одноклассники: https://ok.ru/profile/588724579840 ИНН: 662341416871 Паспорт: 6506915103 СНИЛС: 09442641677 · 19752380004 Тип полиса ОМС: 6696299723000265 Мед учреждение: ДГКБ 11 Екатеринбург Страховая компания: ООО СМК Урал-Рецепт М Адрес: ВЕРХ-ИСЕТСКИЙ, ЕКАТЕРИНБУРГ, ФРОЛОВА д.23 кв.122",
+          "preview": "Фио: Карташов Даниил Александрович Адрес старый: Россия, Свердловская область, Екатеринбург, ул. Ереванская, д 60, кв 138 Адрес: Россия, Свердловская область, Екатеринбург, ул. Фролова, д 23, 9 этаж, кв 122 Номер: +79396091909 Старый телефон: +79680465395 ДР: 26 мар. 2007 (19 лет) ТГ: @Mattiss96 ВК: Mattiss95, Mattiss96 Одноклассники: https://ok.ru/profile/5",
+          "search": "Фио: Карташов Даниил Александрович Адрес старый: Россия, Свердловская область, Екатеринбург, ул. Ереванская, д 60, кв 138 Адрес: Россия, Свердловская область, Екатеринбург, ул. Фролова, д 23, 9 этаж, кв 122 Номер: +79396091909 Старый телефон: +79680465395 ДР: 26 мар. 2007 (19 лет) ТГ: @Mattiss96 ВК: Mattiss95, Mattiss96 Одноклассники: https://ok.ru/profile/588724579840 ИНН: 662341416871 Паспорт: 6506915103 СНИЛС: 09442641677 · 19752380004 Тип полиса ОМС: 6696299723000265 Мед учреждение: ДГКБ 11 Екатеринбург Страховая компания: ООО СМК Урал-Рецепт М Адрес: ВЕРХ-ИСЕТСКИЙ, ЕКАТЕРИНБУРГ, ФРОЛОВА д.21 кв.122",
           "text": ""
         },
         {
@@ -1210,8 +2478,8 @@
           "title": "Личные данные матери Матиза",
           "slug": "rfekaterinburgdanil-kartashov-aleksandrovichlichnye-dannye-materi-matiza-ff4ca7",
           "url": null,
-          "preview": "Фио: Карташова Ольга Викторовна ДР: 18 ноября 1969г Адрес: Свердловская обл, г Екатеринбург, ул Фролова,23,122 Номер: +79045402003 ВК: https://vk.ru/id864439567?from=gifts Одноклассники: https://ok.ru/profile/570522534772 Паспорт: 6515077279 ИНН: 665900866170 Снилс: 07688600715 Тип полиса ОМС: 6648030881000683 Мед учреждение: ЦГБ 3 Екатеринбург Страховая ком",
-          "search": "Фио: Карташова Ольга Викторовна ДР: 18 ноября 1969г Адрес: Свердловская обл, г Екатеринбург, ул Фролова,23,122 Номер: +79045402003 ВК: https://vk.ru/id864439567?from=gifts Одноклассники: https://ok.ru/profile/570522534772 Паспорт: 6515077279 ИНН: 665900866170 Снилс: 07688600715 Тип полиса ОМС: 6648030881000683 Мед учреждение: ЦГБ 3 Екатеринбург Страховая компания: ООО СМК Урал-Рецепт М Почты: sergejmontaj380@gmail.com kartashova801@gmail.com kartahova801@gmail.com Поездки: Адрес 1: Откуда: Фролова ул.,Екатеринбург/, 231 Куда: Ильича ул.,Екатеринбург/, 17",
+          "preview": "Фио: Карташова Ольга Викторовна ДР: 18 ноября 1969г Адрес: Свердловская обл, г Екатеринбург, ул Фролова,23,122 Номер: +79045402003 ВК: https://vk.ru/id864439567?from=gifts Одноклассники: https://ok.ru/profile/570522534772 Одноклассники: https://ok.ru/profile/595621300491 МАКС: https://max.me/+79045402003 ТИКТОК: https://tiktok.com/@6804434496810484741 Паспор",
+          "search": "Фио: Карташова Ольга Викторовна ДР: 18 ноября 1969г Адрес: Свердловская обл, г Екатеринбург, ул Фролова,23,122 Номер: +79045402003 ВК: https://vk.ru/id864439567?from=gifts Одноклассники: https://ok.ru/profile/570522534772 Одноклассники: https://ok.ru/profile/595621300491 МАКС: https://max.me/+79045402003 ТИКТОК: https://tiktok.com/@6804434496810484741 Паспорт: 6515077279 ИНН: 665900866170 Снилс: 07688600715 Тип полиса ОМС: 6648030881000683 Мед учреждение: ЦГБ 3 Екатеринбург Страховая компания: ООО СМК Урал-Рецепт М Почты: sergejmontaj380@gmail.com kartashova801@gmail.com kartahova801@gmail.com Поездки: Адрес 1: Откуда: Фролова ул.,Екатеринбург/, 231 Куда: Ильича ул.,Екатеринбург/, 17",
           "text": ""
         },
         {
@@ -1223,11 +2491,11 @@
           "height": 212,
           "color": null,
           "kind": "note",
-          "title": "Личные данные отца Матиза",
+          "title": "**Статус:** МЕРТВ",
           "slug": "rfekaterinburgdanil-kartashov-aleksandrovichlichnye-dannye-ottsa-matiza-e6b8f9",
           "url": null,
-          "preview": "Фио: Карташов Александр Номер: ??? ВК: ??? Одноклассники: ???",
-          "search": "Фио: Карташов Александр Номер: ??? ВК: ??? Одноклассники: ???",
+          "preview": "Фио: Карташов Александр Александрович, 07.01.1981 Номер: ??? ВК: ??? Одноклассники: ??? Статус: МЕРТВ",
+          "search": "Фио: Карташов Александр Александрович, 07.01.1981 Номер: ??? ВК: ??? Одноклассники: ??? Статус: МЕРТВ",
           "text": ""
         },
         {
@@ -1239,11 +2507,11 @@
           "height": 336,
           "color": null,
           "kind": "note",
-          "title": "Личные данные бабы Матиза",
-          "slug": "rfekaterinburgdanil-kartashov-aleksandrovichlichnye-dannye-baby-matiza-275519",
+          "title": "Личные данные бабы Матиза по материнской линии",
+          "slug": "rfekaterinburgdanil-kartashov-aleksandrovichlichnye-dannye-baby-matiza-p-98e9a0",
           "url": null,
-          "preview": "Фио: Карташова Ирина Александровна ДР: 02.07.1990 Паспорт: Отделом УФМС России по Свердловской области в Железнодорожном районе города Екатеринбурга, id 6510994978 Снилс: 09590546710 Адрес: Россия, Свердловская область, г. Екатеринбург, ул. Сортировочная, д. 12, кв. 20",
-          "search": "Фио: Карташова Ирина Александровна ДР: 02.07.1990 Паспорт: Отделом УФМС России по Свердловской области в Железнодорожном районе города Екатеринбурга, id 6510994978 Снилс: 09590546710 Адрес: Россия, Свердловская область, г. Екатеринбург, ул. Сортировочная, д. 12, кв. 20",
+          "preview": "Фио: Васенина Галина Александровна ДР: 20.08.1941, 85 лет Паспорт: 6504164227 Снилс: 02578184270 ИНН: 667600904510 Адрес: обл. Свердловская, р-н Байкаловский, с. Елань, ул. Пролетарская, Дом 13 Место работы: ОАО ВУХИН Телефон: +79041786294, +79506481360 2026 г Статус: Пенсионер (неработающий) Адрес (второй дом): БАЙКАЛОВСКИЙ Р-Н, ЕЛАНЬ С, КРАСНАЯ УЛ, (Елань,",
+          "search": "Фио: Васенина Галина Александровна ДР: 20.08.1941, 85 лет Паспорт: 6504164227 Снилс: 02578184270 ИНН: 667600904510 Адрес: обл. Свердловская, р-н Байкаловский, с. Елань, ул. Пролетарская, Дом 13 Место работы: ОАО ВУХИН Телефон: +79041786294, +79506481360 2026 г Статус: Пенсионер (неработающий) Адрес (второй дом): БАЙКАЛОВСКИЙ Р-Н, ЕЛАНЬ С, КРАСНАЯ УЛ, (Елань, улица Октябрьская, д. 27а (район свердловская 623875обл байкаловский))",
           "text": ""
         },
         {
@@ -1258,8 +2526,8 @@
           "title": "Личные данные деда Матиза",
           "slug": "rfekaterinburgdanil-kartashov-aleksandrovichlichnye-dannye-deda-matiza-42daec",
           "url": null,
-          "preview": "ВК: https://vk.ru/id208190223",
-          "search": "ВК: https://vk.ru/id208190223",
+          "preview": "Фио: Григорий Карташев ВК: https://vk.ru/id208190223 Заметка: Переезд в Украину изменил фио с КарташЕв на КарташОв",
+          "search": "Фио: Григорий Карташев ВК: https://vk.ru/id208190223 Заметка: Переезд в Украину изменил фио с КарташЕв на КарташОв",
           "text": ""
         },
         {
@@ -1304,10 +2572,10 @@
           "color": null,
           "kind": "note",
           "title": "Личные данные друга Матиза",
-          "slug": "rfekaterinburgmakar-semyshevlichnye-dannye-druga-matiza-b6c639",
+          "slug": "rfekaterinburgmakar-semyshev-mihaylovichlichnye-dannye-druga-matiza-5c70ff",
           "url": null,
-          "preview": "Личные данные: Фио: Макар Семышев Номер: +79676386121 ТГ: @Makar1160 ВК: https://vk.ru/id1098404804 Почты: monarchbog620@mail.ru ruliz620@mail.ru Паспорт: 6514951869 · 6502015842 Статус: Умер от рака сердца, 15.09.2026",
-          "search": "Личные данные: Фио: Макар Семышев Номер: +79676386121 ТГ: @Makar1160 ВК: https://vk.ru/id1098404804 Почты: monarchbog620@mail.ru ruliz620@mail.ru Паспорт: 6514951869 · 6502015842 Статус: Умер от рака сердца, 15.09.2026",
+          "preview": "Личные данные: Фио: Макар Семышев Михайлович Номер: +79676386121 ТГ: @Makar1160 ВК: https://vk.ru/id1098404804 Почты: monarchbog620@mail.ru ruliz620@mail.ru Паспорт: 6514951869 · 6502015842 Статус: Умер от рака сердца, 15.09.2026",
+          "search": "Личные данные: Фио: Макар Семышев Михайлович Номер: +79676386121 ТГ: @Makar1160 ВК: https://vk.ru/id1098404804 Почты: monarchbog620@mail.ru ruliz620@mail.ru Паспорт: 6514951869 · 6502015842 Статус: Умер от рака сердца, 15.09.2026",
           "text": ""
         },
         {
@@ -1320,7 +2588,7 @@
           "color": null,
           "kind": "note",
           "title": "Вселенные и разбор по Макару",
-          "slug": "rfekaterinburgmakar-semyshevvselennye-i-razbor-po-makaru-802892",
+          "slug": "rfekaterinburgmakar-semyshev-mihaylovichvselennye-i-razbor-po-makaru-1bd074",
           "url": null,
           "preview": "Вселенная матизаподобных: Пожиратель людей, каратель, фашист Вселенная С404: Умер Вселенная С404: Не существовал Вселенная PDF-1: Убит Матизом (Данилом Карташовым Александровичем) Вселенная J19C7: Живет и процветает Вселенная С-137 (Наша): Умер 26 мая, воскрес 4 сентября",
           "search": "Вселенная матизаподобных: Пожиратель людей, каратель, фашист Вселенная С404: Умер Вселенная С404: Не существовал Вселенная PDF-1: Убит Матизом (Данилом Карташовым Александровичем) Вселенная J19C7: Живет и процветает Вселенная С-137 (Наша): Умер 26 мая, воскрес 4 сентября",
@@ -1336,7 +2604,7 @@
           "color": null,
           "kind": "note",
           "title": "Какую роль играет Макар",
-          "slug": "rfekaterinburgmakar-semyshevkakuyu-rol-igraet-makar-e33bee",
+          "slug": "rfekaterinburgmakar-semyshev-mihaylovichkakuyu-rol-igraet-makar-bdde93",
           "url": null,
           "preview": "1) Роль девушки для Матиза (Данила Карташова Александровича) 2) Роль подруги в школе 3) Роль дефа Матиза (Данила Карташова Александровича) 4) Родил для Матиза девочку - Аня Карташова",
           "search": "1) Роль девушки для Матиза (Данила Карташова Александровича) 2) Роль подруги в школе 3) Роль дефа Матиза (Данила Карташова Александровича) 4) Родил для Матиза девочку - Аня Карташова",
@@ -1352,7 +2620,7 @@
           "color": null,
           "kind": "note",
           "title": "Статус по политике Макара и Матиза",
-          "slug": "rfekaterinburgmakar-semyshevstatus-po-politike-makara-i-matiza-dca58c",
+          "slug": "rfekaterinburgmakar-semyshev-mihaylovichstatus-po-politike-makara-i-mati-fee8dc",
           "url": null,
           "preview": "Политика: Украина Рожден: РФ",
           "search": "Политика: Украина Рожден: РФ",
@@ -1370,8 +2638,8 @@
           "title": "Личные данные отца Макара",
           "slug": "rfekaterinburgdanil-kartashov-aleksandrovichlichnye-dannye-ottsa-makara-6ec4f9",
           "url": null,
-          "preview": "Фио: Семышев Михаил Викторович Адрес: Екатеринбург ул Авиационная дом 65/1 кв 33, подъезд 1, этаж 17 Номер: +79126276364 ДР: 28.01.1970 (56 лет) Имя на Miltor: Avantbeton.ru Почта: avantbeton@mail.ru",
-          "search": "Фио: Семышев Михаил Викторович Адрес: Екатеринбург ул Авиационная дом 65/1 кв 33, подъезд 1, этаж 17 Номер: +79126276364 ДР: 28.01.1970 (56 лет) Имя на Miltor: Avantbeton.ru Почта: avantbeton@mail.ru",
+          "preview": "Фио: Семышев Михаил Викторович Адрес: Екатеринбург ул Авиационная дом 65/1 кв 333, подъезд 1, этаж 17 Номер: +79126276364 ДР: 28.01.1970 (56 лет) Имя на Miltor: Avantbeton.ru Почта: avantbeton@mail.ru",
+          "search": "Фио: Семышев Михаил Викторович Адрес: Екатеринбург ул Авиационная дом 65/1 кв 333, подъезд 1, этаж 17 Номер: +79126276364 ДР: 28.01.1970 (56 лет) Имя на Miltor: Avantbeton.ru Почта: avantbeton@mail.ru",
           "text": ""
         },
         {
@@ -1386,8 +2654,8 @@
           "title": "Личные данные матери Макара",
           "slug": "rfekaterinburgdanil-kartashov-aleksandrovichlichnye-dannye-materi-makara-669031",
           "url": null,
-          "preview": "Фио: Поспелова Надежда Николаевна Телефон: +79321218390",
-          "search": "Фио: Поспелова Надежда Николаевна Телефон: +79321218390",
+          "preview": "Фио: Семышева Татьяна Альбертовна, ДР: 07.06.1970 Телефон: +79126276234 Адрес: Екатеринбург, улица Крестинского, д. 57, кв. 172 Паспорт: 6515055434 СНИЛС: 14872736300 Почты: radiusd@yandex.ru",
+          "search": "Фио: Семышева Татьяна Альбертовна, ДР: 07.06.1970 Телефон: +79126276234 Адрес: Екатеринбург, улица Крестинского, д. 57, кв. 172 Паспорт: 6515055434 СНИЛС: 14872736300 Почты: radiusd@yandex.ru",
           "text": ""
         },
         {
@@ -1474,8 +2742,8 @@
           "title": "Личные данные сестры Матиза",
           "slug": "rfekaterinburgdanil-kartashov-aleksandrovichlichnye-dannye-sestry-matiza-19d1a0",
           "url": null,
-          "preview": "ВК: https://vk.ru/foxoscorp909 Инфа: или сестра или твинк Статус: Умерла",
-          "search": "ВК: https://vk.ru/foxoscorp909 Инфа: или сестра или твинк Статус: Умерла",
+          "preview": "ВК: https://vk.ru/foxoscorp909 Фио: Карташова Ирина Александровна Дата рождения: 02.07.1990, 36 лет В ЗАГС указано событие «Смерть» Дата смерти в записи: 06.04.2021 Причины смерти в записях: - B22.0Болезнь, вызванная ВИЧ, с проявлениями энцефалопатии - 1C62.3Болезнь, вызванная ВИЧ, клиническая стадия 4, без упоминания о туберкулезе или малярии Паспорт: 65200",
+          "search": "ВК: https://vk.ru/foxoscorp909 Фио: Карташова Ирина Александровна Дата рождения: 02.07.1990, 36 лет В ЗАГС указано событие «Смерть» Дата смерти в записи: 06.04.2021 Причины смерти в записях: - B22.0Болезнь, вызванная ВИЧ, с проявлениями энцефалопатии - 1C62.3Болезнь, вызванная ВИЧ, клиническая стадия 4, без упоминания о туберкулезе или малярии Паспорт: 6520013232 Телефон: 79271959883 СНИЛС: 09590546710 ИНН: 667802729187 Машина: AUDI A6, H070HK36, WAUZZZ4BZWN107749, 2022",
           "text": ""
         },
         {
@@ -1516,7 +2784,7 @@
           "color": null,
           "kind": "video",
           "title": "Пиздецотматиса.mp4",
-          "url": "https://lgd-phantom888.github.io/zoomakaro/vault/%D0%A0%D0%A4/%D0%95%D0%BA%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%BD%D0%B1%D1%83%D1%80%D0%B3/%D0%9C%D0%B0%D0%BA%D0%B0%D1%80%20%D0%A1%D0%B5%D0%BC%D1%8B%D1%88%D0%B5%D0%B2/%D0%A4%D0%BE%D1%82%D0%BA%D0%B8%20%D0%B8%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE%20%D0%9C%D0%B0%D0%BA%D0%B0%D1%80%D0%B0/%D0%9F%D0%B8%D0%B7%D0%B4%D0%B5%D1%86%D0%BE%D1%82%D0%BC%D0%B0%D1%82%D0%B8%D1%81%D0%B0.mp4",
+          "url": "https://lgd-phantom888.github.io/ZOODOLBAEBOV-RF/vault/%D0%A0%D0%A4/%D0%95%D0%BA%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%BD%D0%B1%D1%83%D1%80%D0%B3/%D0%9C%D0%B0%D0%BA%D0%B0%D1%80%20%D0%A1%D0%B5%D0%BC%D1%8B%D1%88%D0%B5%D0%B2%20%D0%9C%D0%B8%D1%85%D0%B0%D0%B9%D0%BB%D0%BE%D0%B2%D0%B8%D1%87/%D0%A4%D0%BE%D1%82%D0%BA%D0%B8%20%D0%B8%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE%20%D0%9C%D0%B0%D0%BA%D0%B0%D1%80%D0%B0/%D0%9F%D0%B8%D0%B7%D0%B4%D0%B5%D1%86%D0%BE%D1%82%D0%BC%D0%B0%D1%82%D0%B8%D1%81%D0%B0.mp4",
           "preview": "",
           "text": ""
         },
@@ -1530,7 +2798,7 @@
           "color": null,
           "kind": "video",
           "title": "Макар.mp4",
-          "url": "https://lgd-phantom888.github.io/zoomakaro/vault/%D0%A0%D0%A4/%D0%95%D0%BA%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%BD%D0%B1%D1%83%D1%80%D0%B3/%D0%9C%D0%B0%D0%BA%D0%B0%D1%80%20%D0%A1%D0%B5%D0%BC%D1%8B%D1%88%D0%B5%D0%B2/%D0%A4%D0%BE%D1%82%D0%BA%D0%B8%20%D0%B8%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE%20%D0%9C%D0%B0%D0%BA%D0%B0%D1%80%D0%B0/%D0%9C%D0%B0%D0%BA%D0%B0%D1%80.mp4",
+          "url": "https://lgd-phantom888.github.io/ZOODOLBAEBOV-RF/vault/%D0%A0%D0%A4/%D0%95%D0%BA%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%BD%D0%B1%D1%83%D1%80%D0%B3/%D0%9C%D0%B0%D0%BA%D0%B0%D1%80%20%D0%A1%D0%B5%D0%BC%D1%8B%D1%88%D0%B5%D0%B2%20%D0%9C%D0%B8%D1%85%D0%B0%D0%B9%D0%BB%D0%BE%D0%B2%D0%B8%D1%87/%D0%A4%D0%BE%D1%82%D0%BA%D0%B8%20%D0%B8%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE%20%D0%9C%D0%B0%D0%BA%D0%B0%D1%80%D0%B0/%D0%9C%D0%B0%D0%BA%D0%B0%D1%80.mp4",
           "preview": "",
           "text": ""
         },
@@ -1544,7 +2812,7 @@
           "color": null,
           "kind": "video",
           "title": "doc_2026-09-07_12-51-29.mp4",
-          "url": "https://lgd-phantom888.github.io/zoomakaro/vault/%D0%A0%D0%A4/%D0%95%D0%BA%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%BD%D0%B1%D1%83%D1%80%D0%B3/%D0%9C%D0%B0%D0%BA%D0%B0%D1%80%20%D0%A1%D0%B5%D0%BC%D1%8B%D1%88%D0%B5%D0%B2/%D0%A4%D0%BE%D1%82%D0%BA%D0%B8%20%D0%B8%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE%20%D0%9C%D0%B0%D0%BA%D0%B0%D1%80%D0%B0/doc_2026-09-07_12-51-29.mp4",
+          "url": "https://lgd-phantom888.github.io/ZOODOLBAEBOV-RF/vault/%D0%A0%D0%A4/%D0%95%D0%BA%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%BD%D0%B1%D1%83%D1%80%D0%B3/%D0%9C%D0%B0%D0%BA%D0%B0%D1%80%20%D0%A1%D0%B5%D0%BC%D1%8B%D1%88%D0%B5%D0%B2%20%D0%9C%D0%B8%D1%85%D0%B0%D0%B9%D0%BB%D0%BE%D0%B2%D0%B8%D1%87/%D0%A4%D0%BE%D1%82%D0%BA%D0%B8%20%D0%B8%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE%20%D0%9C%D0%B0%D0%BA%D0%B0%D1%80%D0%B0/doc_2026-09-07_12-51-29.mp4",
           "preview": "",
           "text": ""
         },
@@ -1558,7 +2826,7 @@
           "color": null,
           "kind": "video",
           "title": "doc_2026-09-07_12-51-37.mp4",
-          "url": "https://lgd-phantom888.github.io/zoomakaro/vault/%D0%A0%D0%A4/%D0%95%D0%BA%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%BD%D0%B1%D1%83%D1%80%D0%B3/%D0%9C%D0%B0%D0%BA%D0%B0%D1%80%20%D0%A1%D0%B5%D0%BC%D1%8B%D1%88%D0%B5%D0%B2/%D0%A4%D0%BE%D1%82%D0%BA%D0%B8%20%D0%B8%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE%20%D0%9C%D0%B0%D0%BA%D0%B0%D1%80%D0%B0/doc_2026-09-07_12-51-37.mp4",
+          "url": "https://lgd-phantom888.github.io/ZOODOLBAEBOV-RF/vault/%D0%A0%D0%A4/%D0%95%D0%BA%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%BD%D0%B1%D1%83%D1%80%D0%B3/%D0%9C%D0%B0%D0%BA%D0%B0%D1%80%20%D0%A1%D0%B5%D0%BC%D1%8B%D1%88%D0%B5%D0%B2%20%D0%9C%D0%B8%D1%85%D0%B0%D0%B9%D0%BB%D0%BE%D0%B2%D0%B8%D1%87/%D0%A4%D0%BE%D1%82%D0%BA%D0%B8%20%D0%B8%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE%20%D0%9C%D0%B0%D0%BA%D0%B0%D1%80%D0%B0/doc_2026-09-07_12-51-37.mp4",
           "preview": "",
           "text": ""
         },
@@ -1586,7 +2854,7 @@
           "color": null,
           "kind": "video",
           "title": "video_2026-09-07_12-59-28.mp4",
-          "url": "https://lgd-phantom888.github.io/zoomakaro/vault/%D0%A0%D0%A4/%D0%95%D0%BA%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%BD%D0%B1%D1%83%D1%80%D0%B3/%D0%9C%D0%B0%D0%BA%D0%B0%D1%80%20%D0%A1%D0%B5%D0%BC%D1%8B%D1%88%D0%B5%D0%B2/%D0%A4%D0%BE%D1%82%D0%BA%D0%B8%20%D0%B8%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE%20%D0%9C%D0%B0%D0%BA%D0%B0%D1%80%D0%B0/video_2026-09-07_12-59-28.mp4",
+          "url": "https://lgd-phantom888.github.io/ZOODOLBAEBOV-RF/vault/%D0%A0%D0%A4/%D0%95%D0%BA%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%BD%D0%B1%D1%83%D1%80%D0%B3/%D0%9C%D0%B0%D0%BA%D0%B0%D1%80%20%D0%A1%D0%B5%D0%BC%D1%8B%D1%88%D0%B5%D0%B2%20%D0%9C%D0%B8%D1%85%D0%B0%D0%B9%D0%BB%D0%BE%D0%B2%D0%B8%D1%87/%D0%A4%D0%BE%D1%82%D0%BA%D0%B8%20%D0%B8%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE%20%D0%9C%D0%B0%D0%BA%D0%B0%D1%80%D0%B0/video_2026-09-07_12-59-28.mp4",
           "preview": "",
           "text": ""
         },
@@ -1600,7 +2868,7 @@
           "color": null,
           "kind": "video",
           "title": "video_2026-09-207_12-56-52.mp4",
-          "url": "https://lgd-phantom888.github.io/zoomakaro/vault/%D0%A0%D0%A4/%D0%95%D0%BA%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%BD%D0%B1%D1%83%D1%80%D0%B3/%D0%9C%D0%B0%D0%BA%D0%B0%D1%80%20%D0%A1%D0%B5%D0%BC%D1%8B%D1%88%D0%B5%D0%B2/%D0%A4%D0%BE%D1%82%D0%BA%D0%B8%20%D0%B8%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE%20%D0%9C%D0%B0%D0%BA%D0%B0%D1%80%D0%B0/video_2026-09-207_12-56-52.mp4",
+          "url": "https://lgd-phantom888.github.io/ZOODOLBAEBOV-RF/vault/%D0%A0%D0%A4/%D0%95%D0%BA%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%BD%D0%B1%D1%83%D1%80%D0%B3/%D0%9C%D0%B0%D0%BA%D0%B0%D1%80%20%D0%A1%D0%B5%D0%BC%D1%8B%D1%88%D0%B5%D0%B2%20%D0%9C%D0%B8%D1%85%D0%B0%D0%B9%D0%BB%D0%BE%D0%B2%D0%B8%D1%87/%D0%A4%D0%BE%D1%82%D0%BA%D0%B8%20%D0%B8%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE%20%D0%9C%D0%B0%D0%BA%D0%B0%D1%80%D0%B0/video_2026-09-207_12-56-52.mp4",
           "preview": "",
           "text": ""
         },
@@ -1614,7 +2882,7 @@
           "color": null,
           "kind": "image",
           "title": "Pasted image 20260907125509.png",
-          "url": "https://lgd-phantom888.github.io/zoomakaro/vault/%D0%A0%D0%A4/%D0%95%D0%BA%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%BD%D0%B1%D1%83%D1%80%D0%B3/%D0%9C%D0%B0%D0%BA%D0%B0%D1%80%20%D0%A1%D0%B5%D0%BC%D1%8B%D1%88%D0%B5%D0%B2/%D0%A4%D0%BE%D1%82%D0%BA%D0%B8%20%D0%B8%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE%20%D0%9C%D0%B0%D0%BA%D0%B0%D1%80%D0%B0/Pasted%20image%2020260907125509.png",
+          "url": "https://lgd-phantom888.github.io/ZOODOLBAEBOV-RF/vault/%D0%A0%D0%A4/%D0%95%D0%BA%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%BD%D0%B1%D1%83%D1%80%D0%B3/%D0%9C%D0%B0%D0%BA%D0%B0%D1%80%20%D0%A1%D0%B5%D0%BC%D1%8B%D1%88%D0%B5%D0%B2%20%D0%9C%D0%B8%D1%85%D0%B0%D0%B9%D0%BB%D0%BE%D0%B2%D0%B8%D1%87/%D0%A4%D0%BE%D1%82%D0%BA%D0%B8%20%D0%B8%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE%20%D0%9C%D0%B0%D0%BA%D0%B0%D1%80%D0%B0/Pasted%20image%2020260907125509.png",
           "preview": "",
           "text": ""
         },
@@ -3087,20 +4355,6 @@
           "text": ""
         },
         {
-          "id": "cf9ec8925426d72d",
-          "type": "file",
-          "x": 880,
-          "y": -360,
-          "width": 400,
-          "height": 868,
-          "color": null,
-          "kind": "image",
-          "title": "photo_2026-09-15_14-04-25.jpg",
-          "url": "/ZOODOLBAEBOV/vault/%D0%9C%D1%83%D1%81%D0%BE%D1%80/photo_2026-09-15_14-04-25.jpg",
-          "preview": "",
-          "text": ""
-        },
-        {
           "id": "01dd0367531bda1a",
           "type": "file",
           "x": 400,
@@ -3168,8 +4422,8 @@
           "title": "Класс 11-В",
           "slug": "rfekaterinburgdanil-kartashov-aleksandrovichklass-11-v-d6cd6b",
           "url": null,
-          "preview": "Ученики Данил Карташов Александрович Макар Семышев Влад Заседко",
-          "search": "Ученики Данил Карташов Александрович Макар Семышев Влад Заседко",
+          "preview": "Ученики: Данил Карташов Александрович Макар Семышев",
+          "search": "Ученики: Данил Карташов Александрович Макар Семышев",
           "text": ""
         },
         {
@@ -3198,8 +4452,8 @@
           "title": "Личные данные брата Матиза",
           "slug": "rfekaterinburgdanil-kartashov-aleksandrovichlichnye-dannye-brata-matiza-aae7b0",
           "url": null,
-          "preview": "Фио: Карташов Сергей Александрович Адрес: Россия, Свердловская область, Екатеринбург, ул. Ереванская, д 60, кв 138 Адрес 2: Екатеринбург ул Сортировочная дом 12 кв 20, подъезд 1, этаж 9 ДР: 09.04.1987 Телефоны: +79321220808, +79506425498, +79533810808 ВК: https://vk.ru/id31978474 Скайп: skype:devil666heart666?call Одноклассники: https://ok.ru/profile/4939378",
-          "search": "Фио: Карташов Сергей Александрович Адрес: Россия, Свердловская область, Екатеринбург, ул. Ереванская, д 60, кв 138 Адрес 2: Екатеринбург ул Сортировочная дом 12 кв 20, подъезд 1, этаж 9 ДР: 09.04.1987 Телефоны: +79321220808, +79506425498, +79533810808 ВК: https://vk.ru/id31978474 Скайп: skype:devil666heart666?call Одноклассники: https://ok.ru/profile/493937831977 Почты: sergejmontaj380@gmail.com devilheart@eka-net.ru (пароль ghbdtn666) Номер карты: 5321304667300898 Паспорт: 2019-11-21 Выдан: ГУ МВД РОССИИ ПО СВЕРДЛОВСКОЙ ОБЛ. Код подразделения: 660-005 Работа: Электрик Школа: №83 Екатеринбург Фейсбук: https://www.facebook.com/profile.php?id=100028191466182",
+          "preview": "Фио: Карташов Сергей Александрович Адрес: Россия, Свердловская область, Екатеринбург, улица Ереванская, д. 60, корп. 25, кв. 138 Адрес 2: Екатеринбург ул Сортировочная дом 12 кв 20, подъезд 1, этаж 9 (Старый адрес) ДР: 09.04.1987 Телефоны: +79321220808, +79506425498, +79533810808 ВК: https://vk.ru/id31978474 Скайп: skype:devil666heart666?call Одноклассники: ",
+          "search": "Фио: Карташов Сергей Александрович Адрес: Россия, Свердловская область, Екатеринбург, улица Ереванская, д. 60, корп. 25, кв. 138 Адрес 2: Екатеринбург ул Сортировочная дом 12 кв 20, подъезд 1, этаж 9 (Старый адрес) ДР: 09.04.1987 Телефоны: +79321220808, +79506425498, +79533810808 ВК: https://vk.ru/id31978474 Скайп: skype:devil666heart666?call Одноклассники: https://ok.ru/profile/493937831977 Почты: sergejmontaj380@gmail.com devilheart@eka-net.ru (пароль ghbdtn666) SERGEJ.KARTASOV.1987.04.09@RAMBLER.RU Номер карты: ~~5321304667300898~~ НОВЫЙ НОМЕР: 7083373207242784295 Паспорт: 6507060334 ИНН: 665904861254 СНИЛС: 09590546609 Выдан: ГУ МВД РОССИИ ПО СВЕРДЛОВСКОЙ ОБЛ. Код подразделения: 660-005 Работа: ~~Электрик~~ (НЕ РАБОТАЕТ/ПЕНСИОНЕР 2020–2026) Школа: №83 Екатеринбург Фейсбук: https://www.facebook.com/profile.php?id=100028191466182 Телефон(устройство): Infinix Note 40 Pro",
           "text": ""
         },
         {
@@ -3269,6 +4523,20 @@
           "kind": "image",
           "title": "Артем и тетя.png",
           "url": "https://lgd-phantom888.github.io/ZOODOLBAEBOV-RB/vault/%D0%A0%D0%91/%D0%90%D1%80%D1%82%D0%B5%D0%BC%20%D0%93%D0%BE%D1%80%D0%BE%D1%88%D0%BA%D0%BE/%D0%A4%D0%BE%D1%82%D0%BA%D0%B8/%D0%90%D1%80%D1%82%D0%B5%D0%BC%20%D0%B8%20%D1%82%D0%B5%D1%82%D1%8F.png",
+          "preview": "",
+          "text": ""
+        },
+        {
+          "id": "cf9ec8925426d72d",
+          "type": "file",
+          "x": 1320,
+          "y": -732,
+          "width": 400,
+          "height": 868,
+          "color": null,
+          "kind": "image",
+          "title": "photo_2026-09-15_14-04-25.jpg",
+          "url": "/ZOODOLBAEBOV/vault/%D0%9C%D1%83%D1%81%D0%BE%D1%80/photo_2026-09-15_14-04-25.jpg",
           "preview": "",
           "text": ""
         }
@@ -4464,10 +5732,10 @@
         "media": 104
       }
     },
-    "rfekaterinburgmakar-semyshevholst-makara-ee72d5": {
-      "slug": "rfekaterinburgmakar-semyshevholst-makara-ee72d5",
+    "rfekaterinburgmakar-semyshev-mihaylovichholst-makara-2db732": {
+      "slug": "rfekaterinburgmakar-semyshev-mihaylovichholst-makara-2db732",
       "title": "Холст Макара",
-      "folder": "РФ/Екатеринбург/Макар Семышев",
+      "folder": "РФ/Екатеринбург/Макар Семышев Михайлович",
       "nodes": [
         {
           "id": "64fe2b75ab0eaf5a",
@@ -4479,10 +5747,10 @@
           "color": null,
           "kind": "note",
           "title": "Личные данные друга Матиза",
-          "slug": "rfekaterinburgmakar-semyshevlichnye-dannye-druga-matiza-b6c639",
+          "slug": "rfekaterinburgmakar-semyshev-mihaylovichlichnye-dannye-druga-matiza-5c70ff",
           "url": null,
-          "preview": "Личные данные: Фио: Макар Семышев Номер: +79676386121 ТГ: @Makar1160 ВК: https://vk.ru/id1098404804 Почты: monarchbog620@mail.ru ruliz620@mail.ru Паспорт: 6514951869 · 6502015842 Статус: Умер от рака сердца, 15.09.2026",
-          "search": "Личные данные: Фио: Макар Семышев Номер: +79676386121 ТГ: @Makar1160 ВК: https://vk.ru/id1098404804 Почты: monarchbog620@mail.ru ruliz620@mail.ru Паспорт: 6514951869 · 6502015842 Статус: Умер от рака сердца, 15.09.2026",
+          "preview": "Личные данные: Фио: Макар Семышев Михайлович Номер: +79676386121 ТГ: @Makar1160 ВК: https://vk.ru/id1098404804 Почты: monarchbog620@mail.ru ruliz620@mail.ru Паспорт: 6514951869 · 6502015842 Статус: Умер от рака сердца, 15.09.2026",
+          "search": "Личные данные: Фио: Макар Семышев Михайлович Номер: +79676386121 ТГ: @Makar1160 ВК: https://vk.ru/id1098404804 Почты: monarchbog620@mail.ru ruliz620@mail.ru Паспорт: 6514951869 · 6502015842 Статус: Умер от рака сердца, 15.09.2026",
           "text": ""
         },
         {
@@ -4495,7 +5763,7 @@
           "color": null,
           "kind": "note",
           "title": "Какую роль играет Макар",
-          "slug": "rfekaterinburgmakar-semyshevkakuyu-rol-igraet-makar-e33bee",
+          "slug": "rfekaterinburgmakar-semyshev-mihaylovichkakuyu-rol-igraet-makar-bdde93",
           "url": null,
           "preview": "1) Роль девушки для Матиза (Данила Карташова Александровича) 2) Роль подруги в школе 3) Роль дефа Матиза (Данила Карташова Александровича) 4) Родил для Матиза девочку - Аня Карташова",
           "search": "1) Роль девушки для Матиза (Данила Карташова Александровича) 2) Роль подруги в школе 3) Роль дефа Матиза (Данила Карташова Александровича) 4) Родил для Матиза девочку - Аня Карташова",
@@ -4511,7 +5779,7 @@
           "color": null,
           "kind": "note",
           "title": "Вселенные и разбор по Макару",
-          "slug": "rfekaterinburgmakar-semyshevvselennye-i-razbor-po-makaru-802892",
+          "slug": "rfekaterinburgmakar-semyshev-mihaylovichvselennye-i-razbor-po-makaru-1bd074",
           "url": null,
           "preview": "Вселенная матизаподобных: Пожиратель людей, каратель, фашист Вселенная С404: Умер Вселенная С404: Не существовал Вселенная PDF-1: Убит Матизом (Данилом Карташовым Александровичем) Вселенная J19C7: Живет и процветает Вселенная С-137 (Наша): Умер 26 мая, воскрес 4 сентября",
           "search": "Вселенная матизаподобных: Пожиратель людей, каратель, фашист Вселенная С404: Умер Вселенная С404: Не существовал Вселенная PDF-1: Убит Матизом (Данилом Карташовым Александровичем) Вселенная J19C7: Живет и процветает Вселенная С-137 (Наша): Умер 26 мая, воскрес 4 сентября",
@@ -4527,7 +5795,7 @@
           "color": null,
           "kind": "note",
           "title": "Статус по политике Макара и Матиза",
-          "slug": "rfekaterinburgmakar-semyshevstatus-po-politike-makara-i-matiza-dca58c",
+          "slug": "rfekaterinburgmakar-semyshev-mihaylovichstatus-po-politike-makara-i-mati-fee8dc",
           "url": null,
           "preview": "Политика: Украина Рожден: РФ",
           "search": "Политика: Украина Рожден: РФ",
@@ -4557,7 +5825,7 @@
           "color": null,
           "kind": "image",
           "title": "Pasted image 20260907124745.png",
-          "url": "https://lgd-phantom888.github.io/zoomakaro/vault/%D0%A0%D0%A4/%D0%95%D0%BA%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%BD%D0%B1%D1%83%D1%80%D0%B3/%D0%9C%D0%B0%D0%BA%D0%B0%D1%80%20%D0%A1%D0%B5%D0%BC%D1%8B%D1%88%D0%B5%D0%B2/%D0%A4%D0%BE%D1%82%D0%BA%D0%B8%20%D0%B8%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE%20%D0%9C%D0%B0%D0%BA%D0%B0%D1%80%D0%B0/Pasted%20image%2020260907124745.png",
+          "url": "https://lgd-phantom888.github.io/ZOODOLBAEBOV-RF/vault/%D0%A0%D0%A4/%D0%95%D0%BA%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%BD%D0%B1%D1%83%D1%80%D0%B3/%D0%9C%D0%B0%D0%BA%D0%B0%D1%80%20%D0%A1%D0%B5%D0%BC%D1%8B%D1%88%D0%B5%D0%B2%20%D0%9C%D0%B8%D1%85%D0%B0%D0%B9%D0%BB%D0%BE%D0%B2%D0%B8%D1%87/%D0%A4%D0%BE%D1%82%D0%BA%D0%B8%20%D0%B8%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE%20%D0%9C%D0%B0%D0%BA%D0%B0%D1%80%D0%B0/Pasted%20image%2020260907124745.png",
           "preview": "",
           "text": ""
         },
@@ -4571,7 +5839,7 @@
           "color": null,
           "kind": "image",
           "title": "Pasted image 20260907124749.png",
-          "url": "https://lgd-phantom888.github.io/zoomakaro/vault/%D0%A0%D0%A4/%D0%95%D0%BA%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%BD%D0%B1%D1%83%D1%80%D0%B3/%D0%9C%D0%B0%D0%BA%D0%B0%D1%80%20%D0%A1%D0%B5%D0%BC%D1%8B%D1%88%D0%B5%D0%B2/%D0%A4%D0%BE%D1%82%D0%BA%D0%B8%20%D0%B8%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE%20%D0%9C%D0%B0%D0%BA%D0%B0%D1%80%D0%B0/Pasted%20image%2020260907124749.png",
+          "url": "https://lgd-phantom888.github.io/ZOODOLBAEBOV-RF/vault/%D0%A0%D0%A4/%D0%95%D0%BA%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%BD%D0%B1%D1%83%D1%80%D0%B3/%D0%9C%D0%B0%D0%BA%D0%B0%D1%80%20%D0%A1%D0%B5%D0%BC%D1%8B%D1%88%D0%B5%D0%B2%20%D0%9C%D0%B8%D1%85%D0%B0%D0%B9%D0%BB%D0%BE%D0%B2%D0%B8%D1%87/%D0%A4%D0%BE%D1%82%D0%BA%D0%B8%20%D0%B8%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE%20%D0%9C%D0%B0%D0%BA%D0%B0%D1%80%D0%B0/Pasted%20image%2020260907124749.png",
           "preview": "",
           "text": ""
         },
@@ -4613,7 +5881,7 @@
           "color": null,
           "kind": "video",
           "title": "doc_2026-09-07_12-51-29.mp4",
-          "url": "https://lgd-phantom888.github.io/zoomakaro/vault/%D0%A0%D0%A4/%D0%95%D0%BA%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%BD%D0%B1%D1%83%D1%80%D0%B3/%D0%9C%D0%B0%D0%BA%D0%B0%D1%80%20%D0%A1%D0%B5%D0%BC%D1%8B%D1%88%D0%B5%D0%B2/%D0%A4%D0%BE%D1%82%D0%BA%D0%B8%20%D0%B8%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE%20%D0%9C%D0%B0%D0%BA%D0%B0%D1%80%D0%B0/doc_2026-09-07_12-51-29.mp4",
+          "url": "https://lgd-phantom888.github.io/ZOODOLBAEBOV-RF/vault/%D0%A0%D0%A4/%D0%95%D0%BA%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%BD%D0%B1%D1%83%D1%80%D0%B3/%D0%9C%D0%B0%D0%BA%D0%B0%D1%80%20%D0%A1%D0%B5%D0%BC%D1%8B%D1%88%D0%B5%D0%B2%20%D0%9C%D0%B8%D1%85%D0%B0%D0%B9%D0%BB%D0%BE%D0%B2%D0%B8%D1%87/%D0%A4%D0%BE%D1%82%D0%BA%D0%B8%20%D0%B8%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE%20%D0%9C%D0%B0%D0%BA%D0%B0%D1%80%D0%B0/doc_2026-09-07_12-51-29.mp4",
           "preview": "",
           "text": ""
         },
@@ -4627,7 +5895,7 @@
           "color": null,
           "kind": "video",
           "title": "doc_2026-09-07_12-51-37.mp4",
-          "url": "https://lgd-phantom888.github.io/zoomakaro/vault/%D0%A0%D0%A4/%D0%95%D0%BA%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%BD%D0%B1%D1%83%D1%80%D0%B3/%D0%9C%D0%B0%D0%BA%D0%B0%D1%80%20%D0%A1%D0%B5%D0%BC%D1%8B%D1%88%D0%B5%D0%B2/%D0%A4%D0%BE%D1%82%D0%BA%D0%B8%20%D0%B8%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE%20%D0%9C%D0%B0%D0%BA%D0%B0%D1%80%D0%B0/doc_2026-09-07_12-51-37.mp4",
+          "url": "https://lgd-phantom888.github.io/ZOODOLBAEBOV-RF/vault/%D0%A0%D0%A4/%D0%95%D0%BA%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%BD%D0%B1%D1%83%D1%80%D0%B3/%D0%9C%D0%B0%D0%BA%D0%B0%D1%80%20%D0%A1%D0%B5%D0%BC%D1%8B%D1%88%D0%B5%D0%B2%20%D0%9C%D0%B8%D1%85%D0%B0%D0%B9%D0%BB%D0%BE%D0%B2%D0%B8%D1%87/%D0%A4%D0%BE%D1%82%D0%BA%D0%B8%20%D0%B8%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE%20%D0%9C%D0%B0%D0%BA%D0%B0%D1%80%D0%B0/doc_2026-09-07_12-51-37.mp4",
           "preview": "",
           "text": ""
         },
@@ -4641,7 +5909,7 @@
           "color": null,
           "kind": "image",
           "title": "Pasted image 20260907124947.png",
-          "url": "https://lgd-phantom888.github.io/zoomakaro/vault/%D0%A0%D0%A4/%D0%95%D0%BA%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%BD%D0%B1%D1%83%D1%80%D0%B3/%D0%9C%D0%B0%D0%BA%D0%B0%D1%80%20%D0%A1%D0%B5%D0%BC%D1%8B%D1%88%D0%B5%D0%B2/%D0%A4%D0%BE%D1%82%D0%BA%D0%B8%20%D0%B8%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE%20%D0%9C%D0%B0%D0%BA%D0%B0%D1%80%D0%B0/Pasted%20image%2020260907124947.png",
+          "url": "https://lgd-phantom888.github.io/ZOODOLBAEBOV-RF/vault/%D0%A0%D0%A4/%D0%95%D0%BA%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%BD%D0%B1%D1%83%D1%80%D0%B3/%D0%9C%D0%B0%D0%BA%D0%B0%D1%80%20%D0%A1%D0%B5%D0%BC%D1%8B%D1%88%D0%B5%D0%B2%20%D0%9C%D0%B8%D1%85%D0%B0%D0%B9%D0%BB%D0%BE%D0%B2%D0%B8%D1%87/%D0%A4%D0%BE%D1%82%D0%BA%D0%B8%20%D0%B8%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE%20%D0%9C%D0%B0%D0%BA%D0%B0%D1%80%D0%B0/Pasted%20image%2020260907124947.png",
           "preview": "",
           "text": ""
         },
@@ -4655,7 +5923,7 @@
           "color": null,
           "kind": "image",
           "title": "Pasted image 20260907125019.png",
-          "url": "https://lgd-phantom888.github.io/zoomakaro/vault/%D0%A0%D0%A4/%D0%95%D0%BA%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%BD%D0%B1%D1%83%D1%80%D0%B3/%D0%9C%D0%B0%D0%BA%D0%B0%D1%80%20%D0%A1%D0%B5%D0%BC%D1%8B%D1%88%D0%B5%D0%B2/%D0%A4%D0%BE%D1%82%D0%BA%D0%B8%20%D0%B8%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE%20%D0%9C%D0%B0%D0%BA%D0%B0%D1%80%D0%B0/Pasted%20image%2020260907125019.png",
+          "url": "https://lgd-phantom888.github.io/ZOODOLBAEBOV-RF/vault/%D0%A0%D0%A4/%D0%95%D0%BA%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%BD%D0%B1%D1%83%D1%80%D0%B3/%D0%9C%D0%B0%D0%BA%D0%B0%D1%80%20%D0%A1%D0%B5%D0%BC%D1%8B%D1%88%D0%B5%D0%B2%20%D0%9C%D0%B8%D1%85%D0%B0%D0%B9%D0%BB%D0%BE%D0%B2%D0%B8%D1%87/%D0%A4%D0%BE%D1%82%D0%BA%D0%B8%20%D0%B8%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE%20%D0%9C%D0%B0%D0%BA%D0%B0%D1%80%D0%B0/Pasted%20image%2020260907125019.png",
           "preview": "",
           "text": ""
         },
@@ -4669,7 +5937,7 @@
           "color": null,
           "kind": "image",
           "title": "Pasted image 20260907125031.png",
-          "url": "https://lgd-phantom888.github.io/zoomakaro/vault/%D0%A0%D0%A4/%D0%95%D0%BA%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%BD%D0%B1%D1%83%D1%80%D0%B3/%D0%9C%D0%B0%D0%BA%D0%B0%D1%80%20%D0%A1%D0%B5%D0%BC%D1%8B%D1%88%D0%B5%D0%B2/%D0%A4%D0%BE%D1%82%D0%BA%D0%B8%20%D0%B8%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE%20%D0%9C%D0%B0%D0%BA%D0%B0%D1%80%D0%B0/Pasted%20image%2020260907125031.png",
+          "url": "https://lgd-phantom888.github.io/ZOODOLBAEBOV-RF/vault/%D0%A0%D0%A4/%D0%95%D0%BA%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%BD%D0%B1%D1%83%D1%80%D0%B3/%D0%9C%D0%B0%D0%BA%D0%B0%D1%80%20%D0%A1%D0%B5%D0%BC%D1%8B%D1%88%D0%B5%D0%B2%20%D0%9C%D0%B8%D1%85%D0%B0%D0%B9%D0%BB%D0%BE%D0%B2%D0%B8%D1%87/%D0%A4%D0%BE%D1%82%D0%BA%D0%B8%20%D0%B8%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE%20%D0%9C%D0%B0%D0%BA%D0%B0%D1%80%D0%B0/Pasted%20image%2020260907125031.png",
           "preview": "",
           "text": ""
         },
@@ -4683,7 +5951,7 @@
           "color": null,
           "kind": "image",
           "title": "Pasted image 20260907125509.png",
-          "url": "https://lgd-phantom888.github.io/zoomakaro/vault/%D0%A0%D0%A4/%D0%95%D0%BA%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%BD%D0%B1%D1%83%D1%80%D0%B3/%D0%9C%D0%B0%D0%BA%D0%B0%D1%80%20%D0%A1%D0%B5%D0%BC%D1%8B%D1%88%D0%B5%D0%B2/%D0%A4%D0%BE%D1%82%D0%BA%D0%B8%20%D0%B8%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE%20%D0%9C%D0%B0%D0%BA%D0%B0%D1%80%D0%B0/Pasted%20image%2020260907125509.png",
+          "url": "https://lgd-phantom888.github.io/ZOODOLBAEBOV-RF/vault/%D0%A0%D0%A4/%D0%95%D0%BA%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%BD%D0%B1%D1%83%D1%80%D0%B3/%D0%9C%D0%B0%D0%BA%D0%B0%D1%80%20%D0%A1%D0%B5%D0%BC%D1%8B%D1%88%D0%B5%D0%B2%20%D0%9C%D0%B8%D1%85%D0%B0%D0%B9%D0%BB%D0%BE%D0%B2%D0%B8%D1%87/%D0%A4%D0%BE%D1%82%D0%BA%D0%B8%20%D0%B8%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE%20%D0%9C%D0%B0%D0%BA%D0%B0%D1%80%D0%B0/Pasted%20image%2020260907125509.png",
           "preview": "",
           "text": ""
         },
@@ -4697,7 +5965,7 @@
           "color": null,
           "kind": "video",
           "title": "Video Project 155.mp4",
-          "url": "https://lgd-phantom888.github.io/zoomakaro/vault/%D0%A0%D0%A4/%D0%95%D0%BA%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%BD%D0%B1%D1%83%D1%80%D0%B3/%D0%9C%D0%B0%D0%BA%D0%B0%D1%80%20%D0%A1%D0%B5%D0%BC%D1%8B%D1%88%D0%B5%D0%B2/%D0%A4%D0%BE%D1%82%D0%BA%D0%B8%20%D0%B8%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE%20%D0%9C%D0%B0%D0%BA%D0%B0%D1%80%D0%B0/Video%20Project%20155.mp4",
+          "url": "https://lgd-phantom888.github.io/ZOODOLBAEBOV-RF/vault/%D0%A0%D0%A4/%D0%95%D0%BA%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%BD%D0%B1%D1%83%D1%80%D0%B3/%D0%9C%D0%B0%D0%BA%D0%B0%D1%80%20%D0%A1%D0%B5%D0%BC%D1%8B%D1%88%D0%B5%D0%B2%20%D0%9C%D0%B8%D1%85%D0%B0%D0%B9%D0%BB%D0%BE%D0%B2%D0%B8%D1%87/%D0%A4%D0%BE%D1%82%D0%BA%D0%B8%20%D0%B8%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE%20%D0%9C%D0%B0%D0%BA%D0%B0%D1%80%D0%B0/Video%20Project%20155.mp4",
           "preview": "",
           "text": ""
         },
@@ -4711,7 +5979,7 @@
           "color": null,
           "kind": "video",
           "title": "video_2026-09-207_12-56-52.mp4",
-          "url": "https://lgd-phantom888.github.io/zoomakaro/vault/%D0%A0%D0%A4/%D0%95%D0%BA%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%BD%D0%B1%D1%83%D1%80%D0%B3/%D0%9C%D0%B0%D0%BA%D0%B0%D1%80%20%D0%A1%D0%B5%D0%BC%D1%8B%D1%88%D0%B5%D0%B2/%D0%A4%D0%BE%D1%82%D0%BA%D0%B8%20%D0%B8%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE%20%D0%9C%D0%B0%D0%BA%D0%B0%D1%80%D0%B0/video_2026-09-207_12-56-52.mp4",
+          "url": "https://lgd-phantom888.github.io/ZOODOLBAEBOV-RF/vault/%D0%A0%D0%A4/%D0%95%D0%BA%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%BD%D0%B1%D1%83%D1%80%D0%B3/%D0%9C%D0%B0%D0%BA%D0%B0%D1%80%20%D0%A1%D0%B5%D0%BC%D1%8B%D1%88%D0%B5%D0%B2%20%D0%9C%D0%B8%D1%85%D0%B0%D0%B9%D0%BB%D0%BE%D0%B2%D0%B8%D1%87/%D0%A4%D0%BE%D1%82%D0%BA%D0%B8%20%D0%B8%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE%20%D0%9C%D0%B0%D0%BA%D0%B0%D1%80%D0%B0/video_2026-09-207_12-56-52.mp4",
           "preview": "",
           "text": ""
         },
@@ -4725,7 +5993,7 @@
           "color": null,
           "kind": "video",
           "title": "Макар.mp4",
-          "url": "https://lgd-phantom888.github.io/zoomakaro/vault/%D0%A0%D0%A4/%D0%95%D0%BA%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%BD%D0%B1%D1%83%D1%80%D0%B3/%D0%9C%D0%B0%D0%BA%D0%B0%D1%80%20%D0%A1%D0%B5%D0%BC%D1%8B%D1%88%D0%B5%D0%B2/%D0%A4%D0%BE%D1%82%D0%BA%D0%B8%20%D0%B8%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE%20%D0%9C%D0%B0%D0%BA%D0%B0%D1%80%D0%B0/%D0%9C%D0%B0%D0%BA%D0%B0%D1%80.mp4",
+          "url": "https://lgd-phantom888.github.io/ZOODOLBAEBOV-RF/vault/%D0%A0%D0%A4/%D0%95%D0%BA%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%BD%D0%B1%D1%83%D1%80%D0%B3/%D0%9C%D0%B0%D0%BA%D0%B0%D1%80%20%D0%A1%D0%B5%D0%BC%D1%8B%D1%88%D0%B5%D0%B2%20%D0%9C%D0%B8%D1%85%D0%B0%D0%B9%D0%BB%D0%BE%D0%B2%D0%B8%D1%87/%D0%A4%D0%BE%D1%82%D0%BA%D0%B8%20%D0%B8%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE%20%D0%9C%D0%B0%D0%BA%D0%B0%D1%80%D0%B0/%D0%9C%D0%B0%D0%BA%D0%B0%D1%80.mp4",
           "preview": "",
           "text": ""
         },
@@ -4739,7 +6007,7 @@
           "color": null,
           "kind": "video",
           "title": "video_2026-09-07_12-59-28.mp4",
-          "url": "https://lgd-phantom888.github.io/zoomakaro/vault/%D0%A0%D0%A4/%D0%95%D0%BA%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%BD%D0%B1%D1%83%D1%80%D0%B3/%D0%9C%D0%B0%D0%BA%D0%B0%D1%80%20%D0%A1%D0%B5%D0%BC%D1%8B%D1%88%D0%B5%D0%B2/%D0%A4%D0%BE%D1%82%D0%BA%D0%B8%20%D0%B8%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE%20%D0%9C%D0%B0%D0%BA%D0%B0%D1%80%D0%B0/video_2026-09-07_12-59-28.mp4",
+          "url": "https://lgd-phantom888.github.io/ZOODOLBAEBOV-RF/vault/%D0%A0%D0%A4/%D0%95%D0%BA%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%BD%D0%B1%D1%83%D1%80%D0%B3/%D0%9C%D0%B0%D0%BA%D0%B0%D1%80%20%D0%A1%D0%B5%D0%BC%D1%8B%D1%88%D0%B5%D0%B2%20%D0%9C%D0%B8%D1%85%D0%B0%D0%B9%D0%BB%D0%BE%D0%B2%D0%B8%D1%87/%D0%A4%D0%BE%D1%82%D0%BA%D0%B8%20%D0%B8%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE%20%D0%9C%D0%B0%D0%BA%D0%B0%D1%80%D0%B0/video_2026-09-07_12-59-28.mp4",
           "preview": "",
           "text": ""
         },
@@ -4753,7 +6021,7 @@
           "color": null,
           "kind": "image",
           "title": "Pasted image 20260907130027.png",
-          "url": "https://lgd-phantom888.github.io/zoomakaro/vault/%D0%A0%D0%A4/%D0%95%D0%BA%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%BD%D0%B1%D1%83%D1%80%D0%B3/%D0%9C%D0%B0%D0%BA%D0%B0%D1%80%20%D0%A1%D0%B5%D0%BC%D1%8B%D1%88%D0%B5%D0%B2/%D0%A4%D0%BE%D1%82%D0%BA%D0%B8%20%D0%B8%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE%20%D0%9C%D0%B0%D0%BA%D0%B0%D1%80%D0%B0/Pasted%20image%2020260907130027.png",
+          "url": "https://lgd-phantom888.github.io/ZOODOLBAEBOV-RF/vault/%D0%A0%D0%A4/%D0%95%D0%BA%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%BD%D0%B1%D1%83%D1%80%D0%B3/%D0%9C%D0%B0%D0%BA%D0%B0%D1%80%20%D0%A1%D0%B5%D0%BC%D1%8B%D1%88%D0%B5%D0%B2%20%D0%9C%D0%B8%D1%85%D0%B0%D0%B9%D0%BB%D0%BE%D0%B2%D0%B8%D1%87/%D0%A4%D0%BE%D1%82%D0%BA%D0%B8%20%D0%B8%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE%20%D0%9C%D0%B0%D0%BA%D0%B0%D1%80%D0%B0/Pasted%20image%2020260907130027.png",
           "preview": "",
           "text": ""
         },
@@ -4795,7 +6063,7 @@
           "color": null,
           "kind": "image",
           "title": "Pasted image 20260907124904.png",
-          "url": "https://lgd-phantom888.github.io/zoomakaro/vault/%D0%A0%D0%A4/%D0%95%D0%BA%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%BD%D0%B1%D1%83%D1%80%D0%B3/%D0%9C%D0%B0%D0%BA%D0%B0%D1%80%20%D0%A1%D0%B5%D0%BC%D1%8B%D1%88%D0%B5%D0%B2/%D0%A4%D0%BE%D1%82%D0%BA%D0%B8%20%D0%B8%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE%20%D0%9C%D0%B0%D0%BA%D0%B0%D1%80%D0%B0/Pasted%20image%2020260907124904.png",
+          "url": "https://lgd-phantom888.github.io/ZOODOLBAEBOV-RF/vault/%D0%A0%D0%A4/%D0%95%D0%BA%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%BD%D0%B1%D1%83%D1%80%D0%B3/%D0%9C%D0%B0%D0%BA%D0%B0%D1%80%20%D0%A1%D0%B5%D0%BC%D1%8B%D1%88%D0%B5%D0%B2%20%D0%9C%D0%B8%D1%85%D0%B0%D0%B9%D0%BB%D0%BE%D0%B2%D0%B8%D1%87/%D0%A4%D0%BE%D1%82%D0%BA%D0%B8%20%D0%B8%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE%20%D0%9C%D0%B0%D0%BA%D0%B0%D1%80%D0%B0/Pasted%20image%2020260907124904.png",
           "preview": "",
           "text": ""
         },
@@ -4809,7 +6077,7 @@
           "color": null,
           "kind": "video",
           "title": "Пиздецотматиса.mp4",
-          "url": "https://lgd-phantom888.github.io/zoomakaro/vault/%D0%A0%D0%A4/%D0%95%D0%BA%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%BD%D0%B1%D1%83%D1%80%D0%B3/%D0%9C%D0%B0%D0%BA%D0%B0%D1%80%20%D0%A1%D0%B5%D0%BC%D1%8B%D1%88%D0%B5%D0%B2/%D0%A4%D0%BE%D1%82%D0%BA%D0%B8%20%D0%B8%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE%20%D0%9C%D0%B0%D0%BA%D0%B0%D1%80%D0%B0/%D0%9F%D0%B8%D0%B7%D0%B4%D0%B5%D1%86%D0%BE%D1%82%D0%BC%D0%B0%D1%82%D0%B8%D1%81%D0%B0.mp4",
+          "url": "https://lgd-phantom888.github.io/ZOODOLBAEBOV-RF/vault/%D0%A0%D0%A4/%D0%95%D0%BA%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%BD%D0%B1%D1%83%D1%80%D0%B3/%D0%9C%D0%B0%D0%BA%D0%B0%D1%80%20%D0%A1%D0%B5%D0%BC%D1%8B%D1%88%D0%B5%D0%B2%20%D0%9C%D0%B8%D1%85%D0%B0%D0%B9%D0%BB%D0%BE%D0%B2%D0%B8%D1%87/%D0%A4%D0%BE%D1%82%D0%BA%D0%B8%20%D0%B8%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE%20%D0%9C%D0%B0%D0%BA%D0%B0%D1%80%D0%B0/%D0%9F%D0%B8%D0%B7%D0%B4%D0%B5%D1%86%D0%BE%D1%82%D0%BC%D0%B0%D1%82%D0%B8%D1%81%D0%B0.mp4",
           "preview": "",
           "text": ""
         }
@@ -4993,8 +6261,8 @@
           "title": "Личные данные матери Вики Алексеевны",
           "slug": "rfmoskvasergiev-posadskoropuskovskvika-alekseevnalichnye-dannye-materi-v-6a40e7",
           "url": null,
-          "preview": "Мать: Алексеева Татьяна Александровна 19.04.1984 Номер мамы: +79670131543 Почта мамы: alexeeva8484@yandex.ru ВК мамы: https://vk.com/id198630608",
-          "search": "Мать: Алексеева Татьяна Александровна 19.04.1984 Номер мамы: +79670131543 Почта мамы: alexeeva8484@yandex.ru ВК мамы: https://vk.com/id198630608",
+          "preview": "Мать: Алексеева Татьяна Александровна 19.04.1984 Адрес: Скоропусковский, улица Связистов, д. 7, кв. 66 Номер мамы: +79670131543 Почта мамы: alexeeva8484@yandex.ru ВК мамы: https://vk.com/id198630608 Паспорт: 4611397783 ИНН: 504213692043 СНИЛС: 11622879960 ОК: https://ok.ru/profile/571855379218 МАКС: https://max.me/+79670131543 Место работы: ООО АИРУС",
+          "search": "Мать: Алексеева Татьяна Александровна 19.04.1984 Адрес: Скоропусковский, улица Связистов, д. 7, кв. 66 Номер мамы: +79670131543 Почта мамы: alexeeva8484@yandex.ru ВК мамы: https://vk.com/id198630608 Паспорт: 4611397783 ИНН: 504213692043 СНИЛС: 11622879960 ОК: https://ok.ru/profile/571855379218 МАКС: https://max.me/+79670131543 Место работы: ООО АИРУС",
           "text": ""
         },
         {
@@ -5100,6 +6368,20 @@
           "url": "https://lgd-phantom888.github.io/ZOODOLBAEBOV-RF/vault/%D0%A0%D0%A4/%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0/%D0%A1%D0%B5%D1%80%D0%B3%D0%B8%D0%B5%D0%B2-%D0%9F%D0%BE%D1%81%D0%B0%D0%B4/%D0%A1%D0%BA%D0%BE%D1%80%D0%BE%D0%BF%D1%83%D1%81%D0%BA%D0%BE%D0%B2%D1%81%D0%BA/%D0%92%D0%B8%D0%BA%D0%B0%20%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B5%D0%B5%D0%B2%D0%BD%D0%B0/%D0%A4%D0%BE%D1%82%D0%BA%D0%B8%20%D0%92%D0%B8%D0%BA%D0%B8%2C%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE/Pasted%20image%2020261125131149.png",
           "preview": "",
           "text": ""
+        },
+        {
+          "id": "bd4e5c667c5750ac",
+          "type": "file",
+          "x": 1600,
+          "y": -1400,
+          "width": 2628,
+          "height": 1055,
+          "color": null,
+          "kind": "image",
+          "title": "Pasted image 20261217192038.png",
+          "url": "https://lgd-phantom888.github.io/ZOODOLBAEBOV-RF/vault/%D0%A0%D0%A4/%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0/%D0%A1%D0%B5%D1%80%D0%B3%D0%B8%D0%B5%D0%B2-%D0%9F%D0%BE%D1%81%D0%B0%D0%B4/%D0%A1%D0%BA%D0%BE%D1%80%D0%BE%D0%BF%D1%83%D1%81%D0%BA%D0%BE%D0%B2%D1%81%D0%BA/%D0%92%D0%B8%D0%BA%D0%B0%20%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B5%D0%B5%D0%B2%D0%BD%D0%B0/%D0%A4%D0%BE%D1%82%D0%BA%D0%B8%20%D0%92%D0%B8%D0%BA%D0%B8%2C%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE/Pasted%20image%2020261217192038.png",
+          "preview": "",
+          "text": ""
         }
       ],
       "edges": [
@@ -5151,19 +6433,26 @@
           "to": "7617436e7b0e7fa0",
           "fromSide": "bottom",
           "toSide": "top"
+        },
+        {
+          "id": "0273a5d190e56d57",
+          "from": "b1a9cf49c3275e51",
+          "to": "bd4e5c667c5750ac",
+          "fromSide": "right",
+          "toSide": "left"
         }
       ],
       "bounds": {
         "x": -600,
         "y": -1520,
-        "width": 2240,
+        "width": 4948,
         "height": 2306
       },
       "stats": {
-        "nodes": 8,
-        "edges": 7,
+        "nodes": 9,
+        "edges": 8,
         "notes": 4,
-        "media": 4
+        "media": 5
       }
     },
     "rfmoskvasergiev-posadskoropuskovskmisha-chernyshovholst-mishi-fdeae2": {
@@ -5237,7 +6526,7 @@
           "x": 100,
           "y": -159,
           "width": 245,
-          "height": 419,
+          "height": 418,
           "color": null,
           "kind": "image",
           "title": "Pasted image 20261126213201.png",
@@ -5868,6 +7157,414 @@
         "edges": 6,
         "notes": 2,
         "media": 4
+      }
+    },
+    "ukrkievіvanov-іvan-andrіyovich-anonim-schaste-01c487": {
+      "slug": "ukrkievіvanov-іvan-andrіyovich-anonim-schaste-01c487",
+      "title": "☭☭Аноним☭☭ счастье",
+      "folder": "УКР/Киев/Іванов Іван Андрійович",
+      "nodes": [
+        {
+          "id": "f123c88497ce7090",
+          "type": "file",
+          "x": -760,
+          "y": -240,
+          "width": 280,
+          "height": 820,
+          "color": null,
+          "kind": "note",
+          "title": "ЗАГС МАСЛАКОВА",
+          "slug": "ukrkievіvanov-іvan-andrіyovichzags-maslakova-ae81c2",
+          "url": null,
+          "preview": "",
+          "search": "",
+          "text": ""
+        },
+        {
+          "id": "a9cbabbe46c78a04",
+          "type": "file",
+          "x": -387,
+          "y": -240,
+          "width": 538,
+          "height": 405,
+          "color": null,
+          "kind": "note",
+          "title": "Личные данные ☭☭Аноним☭☭ счастье",
+          "slug": "ukrkievіvanov-іvan-andrіyovichlichnye-dannye-anonim-schaste-1b9e8b",
+          "url": null,
+          "preview": "Фио: Маслаков Іван Андрійович ДР: 14.02.2011, 15 лет Адрес: Місто Київ, улица Лепсе, д. 20, кв. 47 Место рождения: М. ВАСИЛЬКІВ Паспорт: 1ЕД214220 Дата выдачи паспорта: 06.05.2011 Кем выдан паспорт: Відділ державної реєстрації актів цивільного стану реєстраційної служби Сєвєродонецького управління юстиції у Луганській області",
+          "search": "Фио: Маслаков Іван Андрійович ДР: 14.02.2011, 15 лет Адрес: Місто Київ, улица Лепсе, д. 20, кв. 47 Место рождения: М. ВАСИЛЬКІВ Паспорт: 1ЕД214220 Дата выдачи паспорта: 06.05.2011 Кем выдан паспорт: Відділ державної реєстрації актів цивільного стану реєстраційної служби Сєвєродонецького управління юстиції у Луганській області",
+          "text": ""
+        },
+        {
+          "id": "2cf3df817c7138ea",
+          "type": "file",
+          "x": -387,
+          "y": 214,
+          "width": 538,
+          "height": 360,
+          "color": null,
+          "kind": "note",
+          "title": "Личные данные сестры ☭☭Аноним☭☭ счастье",
+          "slug": "ukrkievіvanov-іvan-andrіyovichlichnye-dannye-sestry-anonim-schaste-8606b2",
+          "url": null,
+          "preview": "Фио: Маслакова Дар'я Андріївна ДР: 30.01.2005 Адрес: Місто Київ, улица Лепсе, д. 20, кв. 47 Место рождения: М. Сєвродонецьк ИНН: 3838101082 Паспорт: 1ЕД281457 Дата выдачи паспорта: 23.02.2005 Кем выдан паспорт: Відділ державної реєстрації актів цивільного стану реєстраційної служби Сєвєродонецького управління юстиції у Луганській області",
+          "search": "Фио: Маслакова Дар'я Андріївна ДР: 30.01.2005 Адрес: Місто Київ, улица Лепсе, д. 20, кв. 47 Место рождения: М. Сєвродонецьк ИНН: 3838101082 Паспорт: 1ЕД281457 Дата выдачи паспорта: 23.02.2005 Кем выдан паспорт: Відділ державної реєстрації актів цивільного стану реєстраційної служби Сєвєродонецького управління юстиції у Луганській області",
+          "text": ""
+        },
+        {
+          "id": "01c54848cf67fba0",
+          "type": "file",
+          "x": -1400,
+          "y": 220,
+          "width": 538,
+          "height": 360,
+          "color": null,
+          "kind": "note",
+          "title": "Личные данные отца ☭☭Аноним☭☭ счастье",
+          "slug": "ukrkievіvanov-іvan-andrіyovichlichnye-dannye-ottsa-anonim-schaste-1aea2b",
+          "url": null,
+          "preview": "Фио: Іванов Андрій Андрійович ДР: 13.03.1972, 54 года Адрес: Місто Київ, улица Лепсе, д. 20, кв. 47 Место рождения: М. ЧИГИРІН ИНН: 2637022710 Паспорт: ВЕ922316 Дата выдачи паспорта: 01.01.0001 Дата обновления: 03.06.2021",
+          "search": "Фио: Іванов Андрій Андрійович ДР: 13.03.1972, 54 года Адрес: Місто Київ, улица Лепсе, д. 20, кв. 47 Место рождения: М. ЧИГИРІН ИНН: 2637022710 Паспорт: ВЕ922316 Дата выдачи паспорта: 01.01.0001 Дата обновления: 03.06.2021",
+          "text": ""
+        },
+        {
+          "id": "b7cfadc8ce4e438c",
+          "type": "file",
+          "x": -1400,
+          "y": -240,
+          "width": 538,
+          "height": 405,
+          "color": null,
+          "kind": "note",
+          "title": "Личные данные матери ☭☭Аноним☭☭ счастье",
+          "slug": "ukrkievіvanov-іvan-andrіyovichlichnye-dannye-materi-anonim-schaste-a9c380",
+          "url": null,
+          "preview": "Фио: Маслакова Марина Вікторівна ДР: 28.02.1979, 47 лет Телефон: +380990445310 Почты: mariha2802.mm@gmail.com Карта лояльности: 11159347472 Адрес: Місто Київ, улица Лепсе, д. 20, кв. 47 Место рождения: М. ВАСИЛЬКІВ Паспорт: 003085765 ИНН: 2891318489 Паспорт: ЕН817344 Дата выдачи паспорта: 01.01.0001 Дата обновления: 03.06.2021",
+          "search": "Фио: Маслакова Марина Вікторівна ДР: 28.02.1979, 47 лет Телефон: +380990445310 Почты: mariha2802.mm@gmail.com Карта лояльности: 11159347472 Адрес: Місто Київ, улица Лепсе, д. 20, кв. 47 Место рождения: М. ВАСИЛЬКІВ Паспорт: 003085765 ИНН: 2891318489 Паспорт: ЕН817344 Дата выдачи паспорта: 01.01.0001 Дата обновления: 03.06.2021",
+          "text": ""
+        },
+        {
+          "id": "fe7fa55757bffc1e",
+          "type": "file",
+          "x": -1800,
+          "y": -640,
+          "width": 280,
+          "height": 810,
+          "color": null,
+          "kind": "note",
+          "title": "ЗАГС НЕЛИЧЕНКО",
+          "slug": "ukrkievіvanov-іvan-andrіyovichzags-nelichenko-019533",
+          "url": null,
+          "preview": "",
+          "search": "",
+          "text": ""
+        },
+        {
+          "id": "bad05db4117a3ca9",
+          "type": "file",
+          "x": -2320,
+          "y": -230,
+          "width": 400,
+          "height": 400,
+          "color": null,
+          "kind": "note",
+          "title": "Личные данные деда ☭☭Аноним☭☭ счастье",
+          "slug": "ukrkievіvanov-іvan-andrіyovichlichnye-dannye-deda-anonim-schaste-5008d0",
+          "url": null,
+          "preview": "Фио: Неліченко Олександр Петрович ДР: 22.03.1956 Почты: mariha2802.mm@gmail.com Адрес: Місто Київ, улица Лепсе, д. 20, кв. 47 Место рождения: с. Воєводівка ИНН: 2053513573 Паспорт: ЕН047116 Дата выдачи паспорта: 06.11.2001 Кем выдан паспорт: Сєвєродонецьким МВУМВС",
+          "search": "Фио: Неліченко Олександр Петрович ДР: 22.03.1956 Почты: mariha2802.mm@gmail.com Адрес: Місто Київ, улица Лепсе, д. 20, кв. 47 Место рождения: с. Воєводівка ИНН: 2053513573 Паспорт: ЕН047116 Дата выдачи паспорта: 06.11.2001 Кем выдан паспорт: Сєвєродонецьким МВУМВС",
+          "text": ""
+        },
+        {
+          "id": "03c3512204ea3c90",
+          "type": "file",
+          "x": 280,
+          "y": -240,
+          "width": 960,
+          "height": 80,
+          "color": null,
+          "kind": "note",
+          "title": "ЖАЛКИЕ УГРОЗКИ",
+          "slug": "ukrkievіvanov-іvan-andrіyovichzhalkie-ugrozki-34c478",
+          "url": null,
+          "preview": "",
+          "search": "",
+          "text": ""
+        },
+        {
+          "id": "a2b0c27ed3558f86",
+          "type": "file",
+          "x": 280,
+          "y": -80,
+          "width": 185,
+          "height": 400,
+          "color": null,
+          "kind": "image",
+          "title": "Pasted image 20261224122415.png",
+          "url": "https://lgd-phantom888.github.io/ZOODOLBAEBOV-UKR/vault/%D0%A3%D0%9A%D0%A0/%D0%9A%D0%B8%D0%B5%D0%B2/%D0%86%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%20%D0%86%D0%B2%D0%B0%D0%BD%20%D0%90%D0%BD%D0%B4%D1%80%D1%96%D0%B9%D0%BE%D0%B2%D0%B8%D1%87/%D0%96%D0%B0%D0%BB%D0%BA%D0%B8%D0%B5%20%D1%83%D0%B3%D1%80%D0%BE%D0%B7%D0%BA%D0%B8%20%D1%88%D0%BA%D0%BE%D0%BB%D0%BE%D1%82%D1%80%D0%BE%D0%BD%D0%B0/Pasted%20image%2020261224122415.png",
+          "preview": "",
+          "text": ""
+        },
+        {
+          "id": "47e1201a35f46f97",
+          "type": "file",
+          "x": 520,
+          "y": -80,
+          "width": 185,
+          "height": 400,
+          "color": null,
+          "kind": "image",
+          "title": "Pasted image 20261224122420.png",
+          "url": "https://lgd-phantom888.github.io/ZOODOLBAEBOV-UKR/vault/%D0%A3%D0%9A%D0%A0/%D0%9A%D0%B8%D0%B5%D0%B2/%D0%86%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%20%D0%86%D0%B2%D0%B0%D0%BD%20%D0%90%D0%BD%D0%B4%D1%80%D1%96%D0%B9%D0%BE%D0%B2%D0%B8%D1%87/%D0%96%D0%B0%D0%BB%D0%BA%D0%B8%D0%B5%20%D1%83%D0%B3%D1%80%D0%BE%D0%B7%D0%BA%D0%B8%20%D1%88%D0%BA%D0%BE%D0%BB%D0%BE%D1%82%D1%80%D0%BE%D0%BD%D0%B0/Pasted%20image%2020261224122420.png",
+          "preview": "",
+          "text": ""
+        },
+        {
+          "id": "983a526ebe4dbe16",
+          "type": "file",
+          "x": 760,
+          "y": -80,
+          "width": 185,
+          "height": 400,
+          "color": null,
+          "kind": "image",
+          "title": "Pasted image 20261224122426.png",
+          "url": "https://lgd-phantom888.github.io/ZOODOLBAEBOV-UKR/vault/%D0%A3%D0%9A%D0%A0/%D0%9A%D0%B8%D0%B5%D0%B2/%D0%86%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%20%D0%86%D0%B2%D0%B0%D0%BD%20%D0%90%D0%BD%D0%B4%D1%80%D1%96%D0%B9%D0%BE%D0%B2%D0%B8%D1%87/%D0%96%D0%B0%D0%BB%D0%BA%D0%B8%D0%B5%20%D1%83%D0%B3%D1%80%D0%BE%D0%B7%D0%BA%D0%B8%20%D1%88%D0%BA%D0%BE%D0%BB%D0%BE%D1%82%D1%80%D0%BE%D0%BD%D0%B0/Pasted%20image%2020261224122426.png",
+          "preview": "",
+          "text": ""
+        },
+        {
+          "id": "59b3b597659b733f",
+          "type": "file",
+          "x": 1000,
+          "y": -80,
+          "width": 185,
+          "height": 400,
+          "color": null,
+          "kind": "image",
+          "title": "Pasted image 20261224122434.png",
+          "url": "https://lgd-phantom888.github.io/ZOODOLBAEBOV-UKR/vault/%D0%A3%D0%9A%D0%A0/%D0%9A%D0%B8%D0%B5%D0%B2/%D0%86%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%20%D0%86%D0%B2%D0%B0%D0%BD%20%D0%90%D0%BD%D0%B4%D1%80%D1%96%D0%B9%D0%BE%D0%B2%D0%B8%D1%87/%D0%96%D0%B0%D0%BB%D0%BA%D0%B8%D0%B5%20%D1%83%D0%B3%D1%80%D0%BE%D0%B7%D0%BA%D0%B8%20%D1%88%D0%BA%D0%BE%D0%BB%D0%BE%D1%82%D1%80%D0%BE%D0%BD%D0%B0/Pasted%20image%2020261224122434.png",
+          "preview": "",
+          "text": ""
+        },
+        {
+          "id": "4f8af6fe5d07152c",
+          "type": "file",
+          "x": 1000,
+          "y": 400,
+          "width": 185,
+          "height": 400,
+          "color": null,
+          "kind": "image",
+          "title": "Pasted image 20261224122441.png",
+          "url": "https://lgd-phantom888.github.io/ZOODOLBAEBOV-UKR/vault/%D0%A3%D0%9A%D0%A0/%D0%9A%D0%B8%D0%B5%D0%B2/%D0%86%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%20%D0%86%D0%B2%D0%B0%D0%BD%20%D0%90%D0%BD%D0%B4%D1%80%D1%96%D0%B9%D0%BE%D0%B2%D0%B8%D1%87/%D0%96%D0%B0%D0%BB%D0%BA%D0%B8%D0%B5%20%D1%83%D0%B3%D1%80%D0%BE%D0%B7%D0%BA%D0%B8%20%D1%88%D0%BA%D0%BE%D0%BB%D0%BE%D1%82%D1%80%D0%BE%D0%BD%D0%B0/Pasted%20image%2020261224122441.png",
+          "preview": "",
+          "text": ""
+        },
+        {
+          "id": "391b4a04e9f37df3",
+          "type": "file",
+          "x": 760,
+          "y": 400,
+          "width": 185,
+          "height": 400,
+          "color": null,
+          "kind": "image",
+          "title": "Pasted image 20261224122445.png",
+          "url": "https://lgd-phantom888.github.io/ZOODOLBAEBOV-UKR/vault/%D0%A3%D0%9A%D0%A0/%D0%9A%D0%B8%D0%B5%D0%B2/%D0%86%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%20%D0%86%D0%B2%D0%B0%D0%BD%20%D0%90%D0%BD%D0%B4%D1%80%D1%96%D0%B9%D0%BE%D0%B2%D0%B8%D1%87/%D0%96%D0%B0%D0%BB%D0%BA%D0%B8%D0%B5%20%D1%83%D0%B3%D1%80%D0%BE%D0%B7%D0%BA%D0%B8%20%D1%88%D0%BA%D0%BE%D0%BB%D0%BE%D1%82%D1%80%D0%BE%D0%BD%D0%B0/Pasted%20image%2020261224122445.png",
+          "preview": "",
+          "text": ""
+        },
+        {
+          "id": "dc54b13320b0032d",
+          "type": "file",
+          "x": 520,
+          "y": 400,
+          "width": 185,
+          "height": 400,
+          "color": null,
+          "kind": "image",
+          "title": "Pasted image 20261224122450.png",
+          "url": "https://lgd-phantom888.github.io/ZOODOLBAEBOV-UKR/vault/%D0%A3%D0%9A%D0%A0/%D0%9A%D0%B8%D0%B5%D0%B2/%D0%86%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%20%D0%86%D0%B2%D0%B0%D0%BD%20%D0%90%D0%BD%D0%B4%D1%80%D1%96%D0%B9%D0%BE%D0%B2%D0%B8%D1%87/%D0%96%D0%B0%D0%BB%D0%BA%D0%B8%D0%B5%20%D1%83%D0%B3%D1%80%D0%BE%D0%B7%D0%BA%D0%B8%20%D1%88%D0%BA%D0%BE%D0%BB%D0%BE%D1%82%D1%80%D0%BE%D0%BD%D0%B0/Pasted%20image%2020261224122450.png",
+          "preview": "",
+          "text": ""
+        },
+        {
+          "id": "655fbae532fb1269",
+          "type": "file",
+          "x": 280,
+          "y": 860,
+          "width": 185,
+          "height": 400,
+          "color": null,
+          "kind": "image",
+          "title": "Pasted image 20261224122502.png",
+          "url": "https://lgd-phantom888.github.io/ZOODOLBAEBOV-UKR/vault/%D0%A3%D0%9A%D0%A0/%D0%9A%D0%B8%D0%B5%D0%B2/%D0%86%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%20%D0%86%D0%B2%D0%B0%D0%BD%20%D0%90%D0%BD%D0%B4%D1%80%D1%96%D0%B9%D0%BE%D0%B2%D0%B8%D1%87/%D0%96%D0%B0%D0%BB%D0%BA%D0%B8%D0%B5%20%D1%83%D0%B3%D1%80%D0%BE%D0%B7%D0%BA%D0%B8%20%D1%88%D0%BA%D0%BE%D0%BB%D0%BE%D1%82%D1%80%D0%BE%D0%BD%D0%B0/Pasted%20image%2020261224122502.png",
+          "preview": "",
+          "text": ""
+        },
+        {
+          "id": "8358241d40c80462",
+          "type": "file",
+          "x": 520,
+          "y": 860,
+          "width": 185,
+          "height": 400,
+          "color": null,
+          "kind": "image",
+          "title": "Pasted image 20261224122512.png",
+          "url": "https://lgd-phantom888.github.io/ZOODOLBAEBOV-UKR/vault/%D0%A3%D0%9A%D0%A0/%D0%9A%D0%B8%D0%B5%D0%B2/%D0%86%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%20%D0%86%D0%B2%D0%B0%D0%BD%20%D0%90%D0%BD%D0%B4%D1%80%D1%96%D0%B9%D0%BE%D0%B2%D0%B8%D1%87/%D0%96%D0%B0%D0%BB%D0%BA%D0%B8%D0%B5%20%D1%83%D0%B3%D1%80%D0%BE%D0%B7%D0%BA%D0%B8%20%D1%88%D0%BA%D0%BE%D0%BB%D0%BE%D1%82%D1%80%D0%BE%D0%BD%D0%B0/Pasted%20image%2020261224122512.png",
+          "preview": "",
+          "text": ""
+        },
+        {
+          "id": "ead4ec32470b1bab",
+          "type": "file",
+          "x": 280,
+          "y": 400,
+          "width": 185,
+          "height": 400,
+          "color": null,
+          "kind": "image",
+          "title": "Pasted image 20261224122457.png",
+          "url": "https://lgd-phantom888.github.io/ZOODOLBAEBOV-UKR/vault/%D0%A3%D0%9A%D0%A0/%D0%9A%D0%B8%D0%B5%D0%B2/%D0%86%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%20%D0%86%D0%B2%D0%B0%D0%BD%20%D0%90%D0%BD%D0%B4%D1%80%D1%96%D0%B9%D0%BE%D0%B2%D0%B8%D1%87/%D0%96%D0%B0%D0%BB%D0%BA%D0%B8%D0%B5%20%D1%83%D0%B3%D1%80%D0%BE%D0%B7%D0%BA%D0%B8%20%D1%88%D0%BA%D0%BE%D0%BB%D0%BE%D1%82%D1%80%D0%BE%D0%BD%D0%B0/Pasted%20image%2020261224122457.png",
+          "preview": "",
+          "text": ""
+        }
+      ],
+      "edges": [
+        {
+          "id": "c01b9b8ea62a5d2f",
+          "from": "b7cfadc8ce4e438c",
+          "to": "f123c88497ce7090",
+          "fromSide": "right",
+          "toSide": "left"
+        },
+        {
+          "id": "fdaae65e2ff716cd",
+          "from": "01c54848cf67fba0",
+          "to": "f123c88497ce7090",
+          "fromSide": "right",
+          "toSide": "left"
+        },
+        {
+          "id": "1abcb8c0690adaef",
+          "from": "f123c88497ce7090",
+          "to": "a9cbabbe46c78a04",
+          "fromSide": "right",
+          "toSide": "left"
+        },
+        {
+          "id": "86a0dd83c3c28621",
+          "from": "f123c88497ce7090",
+          "to": "2cf3df817c7138ea",
+          "fromSide": "right",
+          "toSide": "left"
+        },
+        {
+          "id": "dfa8e5489ee65a06",
+          "from": "fe7fa55757bffc1e",
+          "to": "b7cfadc8ce4e438c",
+          "fromSide": "right",
+          "toSide": "left"
+        },
+        {
+          "id": "593dbc2906fe825e",
+          "from": "bad05db4117a3ca9",
+          "to": "fe7fa55757bffc1e",
+          "fromSide": "right",
+          "toSide": "left"
+        },
+        {
+          "id": "a53afd078c0654c6",
+          "from": "a9cbabbe46c78a04",
+          "to": "03c3512204ea3c90",
+          "fromSide": "right",
+          "toSide": "left"
+        },
+        {
+          "id": "944d85bebf186607",
+          "from": "a2b0c27ed3558f86",
+          "to": "47e1201a35f46f97",
+          "fromSide": "right",
+          "toSide": "left"
+        },
+        {
+          "id": "0b9411bcd79cc513",
+          "from": "47e1201a35f46f97",
+          "to": "983a526ebe4dbe16",
+          "fromSide": "right",
+          "toSide": "left"
+        },
+        {
+          "id": "efa58bffb858cc4b",
+          "from": "983a526ebe4dbe16",
+          "to": "59b3b597659b733f",
+          "fromSide": "right",
+          "toSide": "left"
+        },
+        {
+          "id": "b02f9c4f9203bd05",
+          "from": "59b3b597659b733f",
+          "to": "4f8af6fe5d07152c",
+          "fromSide": "bottom",
+          "toSide": "top"
+        },
+        {
+          "id": "4e79f27ff0b2fd7a",
+          "from": "4f8af6fe5d07152c",
+          "to": "391b4a04e9f37df3",
+          "fromSide": "left",
+          "toSide": "right"
+        },
+        {
+          "id": "e2293cd51d74aadb",
+          "from": "391b4a04e9f37df3",
+          "to": "dc54b13320b0032d",
+          "fromSide": "left",
+          "toSide": "right"
+        },
+        {
+          "id": "1e3eb90d555f8fd9",
+          "from": "dc54b13320b0032d",
+          "to": "ead4ec32470b1bab",
+          "fromSide": "left",
+          "toSide": "right"
+        },
+        {
+          "id": "e43bf33b1d234cc9",
+          "from": "ead4ec32470b1bab",
+          "to": "655fbae532fb1269",
+          "fromSide": "bottom",
+          "toSide": "top"
+        },
+        {
+          "id": "bf7d7ddd7c9c5014",
+          "from": "655fbae532fb1269",
+          "to": "8358241d40c80462",
+          "fromSide": "right",
+          "toSide": "left"
+        },
+        {
+          "id": "16dda860124dbcf9",
+          "from": "03c3512204ea3c90",
+          "to": "a2b0c27ed3558f86",
+          "fromSide": "bottom",
+          "toSide": "top"
+        }
+      ],
+      "bounds": {
+        "x": -2440,
+        "y": -760,
+        "width": 3800,
+        "height": 2140
+      },
+      "stats": {
+        "nodes": 18,
+        "edges": 17,
+        "notes": 8,
+        "media": 10
       }
     },
     "ukrcherkassyvlad-zasedkovlad-zasedko-e32427": {
@@ -7105,9 +8802,9 @@
       "segments": [
         "РФ"
       ],
-      "count": 6,
+      "count": 7,
       "direct": 0,
-      "files": 41
+      "files": 57
     },
     {
       "path": "РФ/Екатеринбург",
@@ -7115,9 +8812,9 @@
         "РФ",
         "Екатеринбург"
       ],
-      "count": 2,
+      "count": 3,
       "direct": 0,
-      "files": 22
+      "files": 38
     },
     {
       "path": "РФ/Екатеринбург/Данил Карташов Александрович",
@@ -7126,9 +8823,9 @@
         "Екатеринбург",
         "Данил Карташов Александрович"
       ],
-      "count": 1,
-      "direct": 1,
-      "files": 17
+      "count": 2,
+      "direct": 2,
+      "files": 33
     },
     {
       "path": "РФ/Екатеринбург/Данил Карташов Александрович/Фотки",
@@ -7143,22 +8840,22 @@
       "files": 0
     },
     {
-      "path": "РФ/Екатеринбург/Макар Семышев",
+      "path": "РФ/Екатеринбург/Макар Семышев Михайлович",
       "segments": [
         "РФ",
         "Екатеринбург",
-        "Макар Семышев"
+        "Макар Семышев Михайлович"
       ],
       "count": 1,
       "direct": 1,
       "files": 5
     },
     {
-      "path": "РФ/Екатеринбург/Макар Семышев/Фотки и видео Макара",
+      "path": "РФ/Екатеринбург/Макар Семышев Михайлович/Фотки и видео Макара",
       "segments": [
         "РФ",
         "Екатеринбург",
-        "Макар Семышев",
+        "Макар Семышев Михайлович",
         "Фотки и видео Макара"
       ],
       "count": 0,
@@ -7338,9 +9035,42 @@
       "segments": [
         "УКР"
       ],
-      "count": 2,
+      "count": 3,
+      "direct": 0,
+      "files": 18
+    },
+    {
+      "path": "УКР/Киев",
+      "segments": [
+        "УКР",
+        "Киев"
+      ],
+      "count": 1,
       "direct": 0,
       "files": 9
+    },
+    {
+      "path": "УКР/Киев/Іванов Іван Андрійович",
+      "segments": [
+        "УКР",
+        "Киев",
+        "Іванов Іван Андрійович"
+      ],
+      "count": 1,
+      "direct": 1,
+      "files": 9
+    },
+    {
+      "path": "УКР/Киев/Іванов Іван Андрійович/Жалкие угрозки школотрона",
+      "segments": [
+        "УКР",
+        "Киев",
+        "Іванов Іван Андрійович",
+        "Жалкие угрозки школотрона"
+      ],
+      "count": 0,
+      "direct": 0,
+      "files": 0
     },
     {
       "path": "УКР/Черкассы",
