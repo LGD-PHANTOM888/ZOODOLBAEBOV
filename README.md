@@ -31,9 +31,13 @@ Obsidian остаётся **одной папкой**: делится тольк
 
 | Папка в Public | Репозиторий | Адрес файла |
 | --- | --- | --- |
+| `Новинки` | `ZOODOLBAEBOV-NW` | `https://lgd-phantom888.github.io/ZOODOLBAEBOV-NW/vault/Новинки/...` |
 | `РФ` | `ZOODOLBAEBOV-RF` | `https://lgd-phantom888.github.io/ZOODOLBAEBOV-RF/vault/РФ/...` |
 | `УКР` | `ZOODOLBAEBOV-UKR` | `https://lgd-phantom888.github.io/ZOODOLBAEBOV-UKR/vault/УКР/...` |
 | `РБ` | `ZOODOLBAEBOV-RB` | `https://lgd-phantom888.github.io/ZOODOLBAEBOV-RB/vault/РБ/...` |
+| `КЗ` | `ZOODOLBABOV_KZ` | `https://lgd-phantom888.github.io/ZOODOLBABOV_KZ/vault/КЗ/...` |
+| `РФ/Екатеринбург/Данил Карташов Александрович` | `zoodanilo` | `https://lgd-phantom888.github.io/zoodanilo/vault/...` |
+| `РФ/Екатеринбург/Макар Семышев` | `zoomakaro` | `https://lgd-phantom888.github.io/zoomakaro/vault/...` |
 | всё остальное | `ZOODOLBAEBOV` | `/ZOODOLBAEBOV/vault/...` |
 
 ### Разовый запуск
