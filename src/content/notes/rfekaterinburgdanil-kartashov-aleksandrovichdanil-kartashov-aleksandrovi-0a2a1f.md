@@ -4,7 +4,7 @@ slug: "rfekaterinburgdanil-kartashov-aleksandrovichdanil-kartashov-aleksandrovi-
 description: "Холст · 53 узлов · 52 связей"
 tags: []
 folder: "РФ/Екатеринбург/Данил Карташов Александрович"
-updated: "2026-12-24T10:27:30.270Z"
+updated: "2026-12-26T11:30:16.681Z"
 source: "РФ/Екатеринбург/Данил Карташов Александрович/Данил Карташов Александрович (Mattiss96, mrzarlikaa).canvas"
 kind: "canvas"
 ---

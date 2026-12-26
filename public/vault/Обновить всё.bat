@@ -7,8 +7,8 @@ set "PROJECT=D:\tests_new\astro-garden"
 if defined SITE_DIR set "PROJECT=%SITE_DIR%"
 
 echo.
-echo  One click: Public -^> site -^> 7 repositories
-echo  NW / RF / UKR / RB / DANILO / MAKARO + main site
+echo  One click: Public -^> site -^> 8 repositories
+echo  NW / RF / UKR / RB / KZ / DANILO / MAKARO + main site
 echo.
 
 if not exist "%PROJECT%\update-site.bat" (

@@ -155,9 +155,10 @@ async function setup(name, site) {
 }
 
 async function main() {
-  const sites = Object.entries(config.mediaSites || {});
+  const only = process.argv.slice(2).filter((arg) => !arg.startsWith('-'));
+  const sites = Object.entries(config.mediaSites || {}).filter(([name]) => !only.length || only.includes(name));
   if (!sites.length) {
-    log('В sync.config.json нет mediaSites.');
+    log('В sync.config.json нет подходящих mediaSites.');
     return false;
   }
 
