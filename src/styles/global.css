@@ -411,110 +411,200 @@ button { font: inherit; cursor: pointer; }
 
 /* ---------- Дерево папок ---------- */
 .folder-tree {
-  border: 1px solid var(--border);
+  position: relative;
+  overflow: hidden;
+  border: 1px solid var(--border-bright);
   background:
-    linear-gradient(155deg, rgba(124, 255, 107, 0.035), transparent 45%),
-    linear-gradient(155deg, var(--panel-2), var(--panel));
-  padding: 12px 14px 16px;
-  box-shadow: var(--shadow);
+    radial-gradient(900px 220px at 0% 0%, rgba(124, 255, 107, 0.08), transparent 60%),
+    linear-gradient(180deg, rgba(13, 21, 24, 0.98), rgba(8, 14, 16, 0.98));
+  box-shadow: 0 20px 50px -28px rgba(0, 0, 0, 0.9), 0 0 0 1px rgba(124, 255, 107, 0.04) inset;
 }
-.folder-tree > details > summary {
+.folder-tree::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background:
+    linear-gradient(90deg, rgba(124, 255, 107, 0.045) 1px, transparent 1px),
+    linear-gradient(rgba(124, 255, 107, 0.03) 1px, transparent 1px);
+  background-size: 28px 28px;
+  mask-image: linear-gradient(180deg, rgba(0,0,0,0.45), transparent 85%);
+}
+.tree-root { position: relative; }
+.tree-root-summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 16px 18px;
+  cursor: pointer;
+  list-style: none;
+  border-bottom: 1px solid var(--border);
+  background: linear-gradient(180deg, rgba(124, 255, 107, 0.09), rgba(124, 255, 107, 0.02));
+}
+.tree-root-summary::-webkit-details-marker,
+.folder-tree summary::-webkit-details-marker { display: none; }
+.tree-root-main {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+}
+.tree-root-icon {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  border: 1px solid rgba(124, 255, 107, 0.35);
+  background: rgba(124, 255, 107, 0.08);
+  color: var(--accent);
+  box-shadow: 0 0 0 1px rgba(124, 255, 107, 0.06), 0 10px 24px -16px rgba(124, 255, 107, 0.7);
+}
+.tree-root-copy { min-width: 0; }
+.tree-root-label {
+  display: block;
+  color: var(--accent);
+  font-family: var(--font-display);
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  line-height: 1;
+  text-transform: uppercase;
+}
+.tree-root-sub {
+  display: block;
+  margin-top: 6px;
+  color: var(--muted);
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 0.08em;
+}
+.tree-root-badge {
+  flex: none;
+  padding: 7px 10px;
+  border: 1px solid rgba(124, 255, 107, 0.28);
+  background: rgba(4, 8, 9, 0.55);
+  color: var(--accent-2);
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+.tree-root-body { padding: 14px 16px 18px; }
+.tree-list { list-style: none; margin: 0; padding: 0; }
+.tree-list .tree-list {
+  margin: 4px 0 6px 18px;
+  padding-left: 14px;
+  border-left: 1px solid rgba(124, 255, 107, 0.14);
+}
+.tree-node { position: relative; margin: 2px 0; }
+.tree-list .tree-list > .tree-node::before {
+  content: '';
+  position: absolute;
+  left: -14px;
+  top: 19px;
+  width: 12px;
+  border-top: 1px solid rgba(124, 255, 107, 0.14);
+  pointer-events: none;
+}
+.tree-row {
   display: flex;
   align-items: center;
   gap: 10px;
-  cursor: pointer;
-  list-style: none;
-  padding: 10px 12px;
-  border: 1px solid var(--border-bright);
-  border-left: 3px solid var(--accent);
-  background: linear-gradient(90deg, rgba(124, 255, 107, 0.09), rgba(124, 255, 107, 0.015));
-  color: var(--accent);
-  font-family: var(--font-mono);
-  font-size: 11px;
-  font-weight: 700;
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
+  min-height: 38px;
+  padding: 7px 10px 7px calc(10px + (var(--depth, 0) * 10px));
+  border: 1px solid transparent;
+  border-radius: 2px;
+  color: var(--text-soft);
+  text-decoration: none;
+  transition: background-color 0.18s ease, border-color 0.18s ease, color 0.18s ease, transform 0.18s ease;
 }
-.folder-tree summary::-webkit-details-marker { display: none; }
+.tree-row--folder { cursor: pointer; }
+.tree-row--leaf { color: #cde6de; }
+.tree-row:hover,
+.tree-row:focus-visible,
+.tree-root-summary:hover,
+.tree-root-summary:focus-visible {
+  border-color: rgba(124, 255, 107, 0.28);
+  background: linear-gradient(90deg, rgba(124, 255, 107, 0.1), rgba(124, 255, 107, 0.015));
+  color: var(--text);
+  outline: none;
+}
+.tree-row:focus-visible,
+.tree-root-summary:focus-visible { box-shadow: 0 0 0 1px rgba(124, 255, 107, 0.35) inset; }
 .tree-caret {
   flex: none;
   display: inline-grid;
   place-items: center;
-  width: 18px; height: 18px;
-  border: 1px solid var(--border-bright);
-  background: rgba(124, 255, 107, 0.08);
+  width: 18px;
+  height: 18px;
   color: var(--accent-2);
+  transition: transform 0.18s ease, color 0.18s ease;
+}
+.tree-caret--placeholder { opacity: 0; }
+details:not([open]) > .tree-row--folder .tree-caret,
+details:not([open]) > .tree-root-summary .tree-caret { transform: rotate(-90deg); color: var(--muted); }
+.tree-icon {
+  flex: none;
+  display: inline-grid;
+  place-items: center;
+  width: 24px;
+  height: 24px;
+  color: var(--muted);
+}
+.tree-icon--folder { color: #9ef08f; }
+.tree-icon--canvas { color: #79d8ff; }
+.tree-row:hover .tree-icon--canvas,
+.tree-row:focus-visible .tree-icon--canvas { color: #b8ecff; }
+.tree-name {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  line-height: 1.35;
+}
+.tree-row--folder .tree-name {
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+.tree-count {
+  flex: none;
+  min-width: 28px;
+  padding: 3px 7px;
+  border: 1px solid rgba(124, 255, 107, 0.18);
+  background: rgba(4, 8, 9, 0.45);
+  color: var(--muted);
   font-family: var(--font-mono);
   font-size: 10px;
   line-height: 1;
-  transition: transform 0.18s ease, background-color 0.18s ease;
-}
-.folder-tree details:not([open]) > summary > .tree-caret { transform: rotate(-90deg); }
-.folder-tree > details > summary:hover .tree-caret { background: rgba(124, 255, 107, 0.16); }
-.tree-name { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-.tree-count {
-  flex: none;
-  padding: 1px 6px;
-  border: 1px solid var(--border-bright);
-  background: rgba(4, 8, 9, 0.6);
-  color: var(--muted);
-  font-size: 9px;
+  text-align: center;
   font-variant-numeric: tabular-nums;
 }
-.tree-list { list-style: none; margin: 0; padding: 0; }
-.tree-list--root { padding-top: 8px; }
-.tree-list ul {
-  list-style: none;
-  margin: 2px 0 4px 10px;
-  padding-left: 14px;
-  border-left: 1px solid var(--border);
-}
-.tree-list li { position: relative; margin: 2px 0; }
-.tree-list ul > li::before {
-  content: '';
-  position: absolute;
-  left: -14px; top: 17px;
-  width: 11px;
-  border-top: 1px solid var(--border);
-  pointer-events: none;
-}
-.tree-list summary {
-  min-height: 30px;
-  padding: 6px 10px;
-  border: 1px solid transparent;
-  color: var(--text-soft);
-  background: transparent;
-  font-size: 10px;
-  letter-spacing: 0.04em;
-  text-transform: none;
-  transition: background-color 0.18s ease, border-color 0.18s ease, color 0.18s ease;
-}
-.tree-list summary:hover,
-.tree-list summary:focus-visible,
-.tree-leaf:hover,
-.tree-leaf:focus-visible {
-  border-color: var(--border-bright);
-  background: rgba(124, 255, 107, 0.08);
-  color: var(--accent);
-  outline: none;
-}
-.tree-list summary:focus-visible,
-.tree-leaf:focus-visible { box-shadow: 0 0 0 1px var(--accent) inset; }
-.tree-leaf {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  min-height: 30px;
-  padding: 6px 10px;
-  border: 1px solid transparent;
-  color: var(--text-soft);
+.tree-kind {
+  flex: none;
+  color: rgba(121, 216, 255, 0.72);
   font-family: var(--font-mono);
-  font-size: 10px;
-  text-decoration: none;
-  transition: background-color 0.18s ease, border-color 0.18s ease, color 0.18s ease;
+  font-size: 9px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
 }
-.tree-icon { flex: none; color: var(--accent-2); font-size: 9px; }
-.tree-leaf .tree-name { color: inherit; }
+.tree-row:hover .tree-kind,
+.tree-row:focus-visible .tree-kind { color: rgba(184, 236, 255, 0.95); }
+@media (max-width: 700px) {
+  .tree-root-summary { padding: 14px; align-items: flex-start; }
+  .tree-root-badge { margin-left: 50px; }
+  .tree-root-summary { flex-wrap: wrap; }
+  .tree-root-body { padding: 12px; }
+  .tree-row { min-height: 42px; padding-right: 8px; }
+  .tree-name { white-space: normal; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
+  .tree-kind { display: none; }
+}
 
 /* ---------- Папки ---------- */
 .folder-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 14px; }
